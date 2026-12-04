@@ -1,19 +1,21 @@
 
+
 import { Link, NavLink, useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 
 export default function Navbar({ onOpenAddModal }) {
   const navigate = useNavigate();
-  const isAuthenticated = Boolean(localStorage.getItem('token'));
+  const { isAuthenticated, user, signout } = useAuth();
 
-  const handleLogout = () => {
-    localStorage.removeItem('token');
-    navigate('/login');
+  const handleSignOut = () => {
+    signout();
+    navigate('/signin');
   };
 
   const navLinkClass = ({ isActive }) =>
     `text-sm font-medium transition ${
       isActive
-        ? 'text-zinc-900 border-b-2 border-zinc-900 pb-1'
+        ? 'text-zinc-900 underline underline-offset-8 decoration-2'
         : 'text-zinc-500 hover:text-zinc-900'
     }`;
 
@@ -50,6 +52,16 @@ export default function Navbar({ onOpenAddModal }) {
 
           {isAuthenticated ? (
             <>
+              <NavLink
+                to="/profile"
+                className={navLinkClass}
+              >
+                My Profile
+                {user?.name
+                  ? ` (${user.name.split(' ')[0]})`
+                  : ''}
+              </NavLink>
+
               <button
                 type="button"
                 onClick={onOpenAddModal}
@@ -60,19 +72,28 @@ export default function Navbar({ onOpenAddModal }) {
 
               <button
                 type="button"
-                onClick={handleLogout}
+                onClick={handleSignOut}
                 className="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition cursor-pointer"
               >
-                Log Out
+                Sign Out
               </button>
             </>
           ) : (
-            <Link
-              to="/login"
-              className="px-3.5 py-1.5 text-sm font-medium border border-zinc-300 text-zinc-900 rounded-md hover:border-zinc-900 transition"
-            >
-              Sign In
-            </Link>
+            <>
+              <NavLink
+                to="/signin"
+                className={navLinkClass}
+              >
+                Sign In
+              </NavLink>
+
+              <Link
+                to="/signup"
+                className="px-3.5 py-1.5 text-sm font-medium bg-zinc-900 text-white rounded-md hover:bg-zinc-800 transition"
+              >
+                Sign Up
+              </Link>
+            </>
           )}
         </div>
       </div>

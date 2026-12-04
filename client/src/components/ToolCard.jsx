@@ -1,22 +1,7 @@
 
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-
-function getCurrentUser() {
-  try {
-    const token = localStorage.getItem('token');
-    if (!token) return null;
-
-    const payload = JSON.parse(atob(token.split('.')[1]));
-
-    return {
-      id: payload.sub || payload.id || payload._id || payload.userId,
-      name: payload.name || payload.fullName || null,
-    };
-  } catch {
-    return null;
-  }
-}
+import { useAuth } from '../context/AuthContext';
 
 export default function ToolCard({
   tool,
@@ -24,8 +9,10 @@ export default function ToolCard({
   onDeleteTool,
 }) {
   const navigate = useNavigate();
+  const { user, isAuthenticated } = useAuth();
 
   const [isEditing, setIsEditing] = useState(false);
+
   const [editData, setEditData] = useState({
     name: tool.name,
     category: tool.category,
@@ -33,27 +20,29 @@ export default function ToolCard({
     description: tool.description,
   });
 
-  const currentUser = getCurrentUser();
-
+  // Identify the tool owner
   const ownerId =
     typeof tool.owner === 'object'
       ? tool.owner?._id
       : tool.owner;
 
+  const currentUserId = user?._id || user?.id;
+
   const isOwner = Boolean(
-    currentUser?.id &&
+    currentUserId &&
     ownerId &&
-    String(currentUser.id) === String(ownerId)
+    String(currentUserId) === String(ownerId)
   );
 
+  // Display the owner's name
   const ownerName =
     (typeof tool.owner === 'object'
       ? tool.owner?.name || tool.owner?.fullName
       : null) || tool.ownerName;
 
   const ownerLabel = isOwner
-    ? currentUser?.name
-      ? `${currentUser.name} (You)`
+    ? user?.name
+      ? `${user.name} (You)`
       : 'You'
     : ownerName
       ? `${ownerName} (Neighbor)`
@@ -61,24 +50,27 @@ export default function ToolCard({
 
   const isAvailable = tool.isAvailable !== false;
 
+  // UPDATE: Save changes to an owned tool
   const handleSave = (e) => {
     e.preventDefault();
+
     onUpdateTool(tool._id, editData);
     setIsEditing(false);
   };
 
-  // Open the Borrow Request form for this tool
+  // BORROW: Open the borrowing form
   const handleBorrowClick = () => {
     if (isOwner || !isAvailable) return;
 
-    if (!localStorage.getItem('token')) {
-      navigate('/login');
+    if (!isAuthenticated) {
+      navigate('/signin');
       return;
     }
 
     navigate(`/borrow-requests/new/${tool._id}`);
   };
 
+  // EDIT TOOL FORM
   if (isEditing) {
     return (
       <form
@@ -90,7 +82,10 @@ export default function ToolCard({
           required
           value={editData.name}
           onChange={(e) =>
-            setEditData({ ...editData, name: e.target.value })
+            setEditData({
+              ...editData,
+              name: e.target.value,
+            })
           }
           className="w-full px-2.5 py-1.5 text-sm font-semibold border border-zinc-300 rounded"
         />
@@ -99,7 +94,10 @@ export default function ToolCard({
           <select
             value={editData.category}
             onChange={(e) =>
-              setEditData({ ...editData, category: e.target.value })
+              setEditData({
+                ...editData,
+                category: e.target.value,
+              })
             }
             className="w-full px-2 py-1.5 text-xs border border-zinc-300 rounded bg-white"
           >
@@ -115,7 +113,10 @@ export default function ToolCard({
           <select
             value={editData.condition}
             onChange={(e) =>
-              setEditData({ ...editData, condition: e.target.value })
+              setEditData({
+                ...editData,
+                condition: e.target.value,
+              })
             }
             className="w-full px-2 py-1.5 text-xs border border-zinc-300 rounded bg-white"
           >
@@ -158,6 +159,7 @@ export default function ToolCard({
     );
   }
 
+  // TOOL CARD
   return (
     <div className="flex flex-col justify-between border border-zinc-200 bg-white p-5 rounded-lg transition hover:border-zinc-400">
       <div>

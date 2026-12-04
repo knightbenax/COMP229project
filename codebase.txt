@@ -1,0 +1,3233 @@
+.
+./middleware
+./middleware/errorHandlers.ts
+./middleware/auth.ts
+./types
+./types/express.d.ts
+./config
+./config/env.ts
+./config/db.ts
+./config/swagger.ts
+./app.ts
+./models
+./models/Tool.ts
+./models/BorrowRequest.ts
+./models/User.ts
+./README.md
+./codebase.txt
+./package-lock.json
+./package.json
+./tsconfig.json
+./controllers
+./controllers/toolController.ts
+./controllers/borrowRequestController.ts
+./controllers/authController.ts
+./server.ts
+./client
+./client/index.html
+./client/node_modules
+./client/node_modules/tinyglobby
+./client/node_modules/tinyglobby/LICENSE
+./client/node_modules/tinyglobby/dist
+./client/node_modules/tinyglobby/README.md
+./client/node_modules/tinyglobby/package.json
+./client/node_modules/tapable
+./client/node_modules/tapable/tapable.d.ts
+./client/node_modules/tapable/LICENSE
+./client/node_modules/tapable/README.md
+./client/node_modules/tapable/package.json
+./client/node_modules/tapable/lib
+./client/node_modules/zod
+./client/node_modules/zod/v4-mini
+./client/node_modules/zod/locales
+./client/node_modules/zod/LICENSE
+./client/node_modules/zod/mini
+./client/node_modules/zod/index.d.cts
+./client/node_modules/zod/index.js
+./client/node_modules/zod/README.md
+./client/node_modules/zod/v4
+./client/node_modules/zod/package.json
+./client/node_modules/zod/v3
+./client/node_modules/zod/index.cjs
+./client/node_modules/zod/compile.cjs
+./client/node_modules/zod/compile.d.cts
+./client/node_modules/zod/index.d.ts
+./client/node_modules/zod/compile.d.ts
+./client/node_modules/zod/compile.js
+./client/node_modules/zod/src
+./client/node_modules/jsesc
+./client/node_modules/jsesc/man
+./client/node_modules/jsesc/bin
+./client/node_modules/jsesc/jsesc.js
+./client/node_modules/jsesc/LICENSE-MIT.txt
+./client/node_modules/jsesc/README.md
+./client/node_modules/jsesc/package.json
+./client/node_modules/@types
+./client/node_modules/@types/esrecurse
+./client/node_modules/@types/react-dom
+./client/node_modules/@types/estree
+./client/node_modules/@types/react
+./client/node_modules/@types/json-schema
+./client/node_modules/globals
+./client/node_modules/globals/globals.json
+./client/node_modules/globals/license
+./client/node_modules/globals/index.js
+./client/node_modules/globals/readme.md
+./client/node_modules/globals/package.json
+./client/node_modules/globals/index.d.ts
+./client/node_modules/browserslist
+./client/node_modules/browserslist/error.d.ts
+./client/node_modules/browserslist/LICENSE
+./client/node_modules/browserslist/index.js
+./client/node_modules/browserslist/error.js
+./client/node_modules/browserslist/README.md
+./client/node_modules/browserslist/node.js
+./client/node_modules/browserslist/parse.js
+./client/node_modules/browserslist/package.json
+./client/node_modules/browserslist/cli.js
+./client/node_modules/browserslist/index.d.ts
+./client/node_modules/browserslist/browser.js
+./client/node_modules/shebang-regex
+./client/node_modules/shebang-regex/license
+./client/node_modules/shebang-regex/index.js
+./client/node_modules/shebang-regex/readme.md
+./client/node_modules/shebang-regex/package.json
+./client/node_modules/shebang-regex/index.d.ts
+./client/node_modules/jiti
+./client/node_modules/jiti/LICENSE
+./client/node_modules/jiti/dist
+./client/node_modules/jiti/README.md
+./client/node_modules/jiti/package.json
+./client/node_modules/jiti/lib
+./client/node_modules/csstype
+./client/node_modules/csstype/LICENSE
+./client/node_modules/csstype/README.md
+./client/node_modules/csstype/index.js.flow
+./client/node_modules/csstype/package.json
+./client/node_modules/csstype/index.d.ts
+./client/node_modules/@rolldown
+./client/node_modules/@rolldown/binding-darwin-arm64
+./client/node_modules/@rolldown/pluginutils
+./client/node_modules/lightningcss-darwin-arm64
+./client/node_modules/lightningcss-darwin-arm64/lightningcss.darwin-arm64.node
+./client/node_modules/lightningcss-darwin-arm64/LICENSE
+./client/node_modules/lightningcss-darwin-arm64/README.md
+./client/node_modules/lightningcss-darwin-arm64/package.json
+./client/node_modules/flatted
+./client/node_modules/flatted/types
+./client/node_modules/flatted/LICENSE
+./client/node_modules/flatted/python
+./client/node_modules/flatted/esm
+./client/node_modules/flatted/golang
+./client/node_modules/flatted/esm.js
+./client/node_modules/flatted/index.js
+./client/node_modules/flatted/php
+./client/node_modules/flatted/README.md
+./client/node_modules/flatted/package.json
+./client/node_modules/flatted/min.js
+./client/node_modules/flatted/es.js
+./client/node_modules/flatted/cjs
+./client/node_modules/cacheable
+./client/node_modules/cacheable/LICENSE
+./client/node_modules/cacheable/dist
+./client/node_modules/cacheable/README.md
+./client/node_modules/cacheable/package.json
+./client/node_modules/es-errors
+./client/node_modules/es-errors/range.js
+./client/node_modules/es-errors/type.js
+./client/node_modules/es-errors/LICENSE
+./client/node_modules/es-errors/test
+./client/node_modules/es-errors/CHANGELOG.md
+./client/node_modules/es-errors/uri.d.ts
+./client/node_modules/es-errors/range.d.ts
+./client/node_modules/es-errors/index.js
+./client/node_modules/es-errors/README.md
+./client/node_modules/es-errors/eval.js
+./client/node_modules/es-errors/package.json
+./client/node_modules/es-errors/tsconfig.json
+./client/node_modules/es-errors/type.d.ts
+./client/node_modules/es-errors/index.d.ts
+./client/node_modules/es-errors/eval.d.ts
+./client/node_modules/es-errors/syntax.js
+./client/node_modules/es-errors/ref.d.ts
+./client/node_modules/es-errors/syntax.d.ts
+./client/node_modules/es-errors/ref.js
+./client/node_modules/es-errors/uri.js
+./client/node_modules/agent-base
+./client/node_modules/agent-base/dist
+./client/node_modules/agent-base/README.md
+./client/node_modules/agent-base/package.json
+./client/node_modules/agent-base/src
+./client/node_modules/ms
+./client/node_modules/ms/license.md
+./client/node_modules/ms/index.js
+./client/node_modules/ms/readme.md
+./client/node_modules/ms/package.json
+./client/node_modules/math-intrinsics
+./client/node_modules/math-intrinsics/isInteger.js
+./client/node_modules/math-intrinsics/floor.d.ts
+./client/node_modules/math-intrinsics/LICENSE
+./client/node_modules/math-intrinsics/test
+./client/node_modules/math-intrinsics/floor.js
+./client/node_modules/math-intrinsics/CHANGELOG.md
+./client/node_modules/math-intrinsics/mod.d.ts
+./client/node_modules/math-intrinsics/abs.js
+./client/node_modules/math-intrinsics/pow.js
+./client/node_modules/math-intrinsics/max.js
+./client/node_modules/math-intrinsics/constants
+./client/node_modules/math-intrinsics/abs.d.ts
+./client/node_modules/math-intrinsics/isInteger.d.ts
+./client/node_modules/math-intrinsics/min.d.ts
+./client/node_modules/math-intrinsics/isNaN.d.ts
+./client/node_modules/math-intrinsics/max.d.ts
+./client/node_modules/math-intrinsics/isNaN.js
+./client/node_modules/math-intrinsics/isNegativeZero.d.ts
+./client/node_modules/math-intrinsics/sign.js
+./client/node_modules/math-intrinsics/README.md
+./client/node_modules/math-intrinsics/pow.d.ts
+./client/node_modules/math-intrinsics/package.json
+./client/node_modules/math-intrinsics/sign.d.ts
+./client/node_modules/math-intrinsics/isFinite.d.ts
+./client/node_modules/math-intrinsics/mod.js
+./client/node_modules/math-intrinsics/tsconfig.json
+./client/node_modules/math-intrinsics/round.d.ts
+./client/node_modules/math-intrinsics/round.js
+./client/node_modules/math-intrinsics/min.js
+./client/node_modules/math-intrinsics/isNegativeZero.js
+./client/node_modules/math-intrinsics/isFinite.js
+./client/node_modules/prelude-ls
+./client/node_modules/prelude-ls/LICENSE
+./client/node_modules/prelude-ls/CHANGELOG.md
+./client/node_modules/prelude-ls/README.md
+./client/node_modules/prelude-ls/package.json
+./client/node_modules/prelude-ls/lib
+./client/node_modules/node-releases
+./client/node_modules/node-releases/LICENSE
+./client/node_modules/node-releases/README.md
+./client/node_modules/node-releases/package.json
+./client/node_modules/node-releases/data
+./client/node_modules/escape-string-regexp
+./client/node_modules/escape-string-regexp/license
+./client/node_modules/escape-string-regexp/index.js
+./client/node_modules/escape-string-regexp/readme.md
+./client/node_modules/escape-string-regexp/package.json
+./client/node_modules/escape-string-regexp/index.d.ts
+./client/node_modules/has-tostringtag
+./client/node_modules/has-tostringtag/LICENSE
+./client/node_modules/has-tostringtag/test
+./client/node_modules/has-tostringtag/CHANGELOG.md
+./client/node_modules/has-tostringtag/index.js
+./client/node_modules/has-tostringtag/shams.js
+./client/node_modules/has-tostringtag/README.md
+./client/node_modules/has-tostringtag/package.json
+./client/node_modules/has-tostringtag/tsconfig.json
+./client/node_modules/has-tostringtag/shams.d.ts
+./client/node_modules/has-tostringtag/index.d.ts
+./client/node_modules/qified
+./client/node_modules/qified/LICENSE
+./client/node_modules/qified/dist
+./client/node_modules/qified/node_modules
+./client/node_modules/qified/README.md
+./client/node_modules/qified/package.json
+./client/node_modules/lru-cache
+./client/node_modules/lru-cache/LICENSE
+./client/node_modules/lru-cache/index.js
+./client/node_modules/lru-cache/README.md
+./client/node_modules/lru-cache/package.json
+./client/node_modules/imurmurhash
+./client/node_modules/imurmurhash/imurmurhash.js
+./client/node_modules/imurmurhash/README.md
+./client/node_modules/imurmurhash/package.json
+./client/node_modules/imurmurhash/imurmurhash.min.js
+./client/node_modules/eslint-scope
+./client/node_modules/eslint-scope/LICENSE
+./client/node_modules/eslint-scope/dist
+./client/node_modules/eslint-scope/README.md
+./client/node_modules/eslint-scope/package.json
+./client/node_modules/eslint-scope/lib
+./client/node_modules/punycode
+./client/node_modules/punycode/punycode.es6.js
+./client/node_modules/punycode/punycode.js
+./client/node_modules/punycode/LICENSE-MIT.txt
+./client/node_modules/punycode/README.md
+./client/node_modules/punycode/package.json
+./client/node_modules/escalade
+./client/node_modules/escalade/license
+./client/node_modules/escalade/dist
+./client/node_modules/escalade/index.d.mts
+./client/node_modules/escalade/readme.md
+./client/node_modules/escalade/package.json
+./client/node_modules/escalade/sync
+./client/node_modules/escalade/index.d.ts
+./client/node_modules/fast-json-stable-stringify
+./client/node_modules/fast-json-stable-stringify/benchmark
+./client/node_modules/fast-json-stable-stringify/LICENSE
+./client/node_modules/fast-json-stable-stringify/test
+./client/node_modules/fast-json-stable-stringify/example
+./client/node_modules/fast-json-stable-stringify/index.js
+./client/node_modules/fast-json-stable-stringify/README.md
+./client/node_modules/fast-json-stable-stringify/package.json
+./client/node_modules/fast-json-stable-stringify/index.d.ts
+./client/node_modules/detect-libc
+./client/node_modules/detect-libc/LICENSE
+./client/node_modules/detect-libc/README.md
+./client/node_modules/detect-libc/package.json
+./client/node_modules/detect-libc/lib
+./client/node_modules/detect-libc/index.d.ts
+./client/node_modules/balanced-match
+./client/node_modules/balanced-match/LICENSE.md
+./client/node_modules/balanced-match/dist
+./client/node_modules/balanced-match/README.md
+./client/node_modules/balanced-match/package.json
+./client/node_modules/path-exists
+./client/node_modules/path-exists/license
+./client/node_modules/path-exists/index.js
+./client/node_modules/path-exists/readme.md
+./client/node_modules/path-exists/package.json
+./client/node_modules/path-exists/index.d.ts
+./client/node_modules/@eslint
+./client/node_modules/@eslint/config-array
+./client/node_modules/@eslint/config-helpers
+./client/node_modules/@eslint/core
+./client/node_modules/@eslint/js
+./client/node_modules/@eslint/object-schema
+./client/node_modules/@eslint/plugin-kit
+./client/node_modules/call-bind-apply-helpers
+./client/node_modules/call-bind-apply-helpers/reflectApply.d.ts
+./client/node_modules/call-bind-apply-helpers/functionApply.js
+./client/node_modules/call-bind-apply-helpers/LICENSE
+./client/node_modules/call-bind-apply-helpers/functionCall.d.ts
+./client/node_modules/call-bind-apply-helpers/test
+./client/node_modules/call-bind-apply-helpers/CHANGELOG.md
+./client/node_modules/call-bind-apply-helpers/index.js
+./client/node_modules/call-bind-apply-helpers/applyBind.js
+./client/node_modules/call-bind-apply-helpers/actualApply.js
+./client/node_modules/call-bind-apply-helpers/reflectApply.js
+./client/node_modules/call-bind-apply-helpers/functionCall.js
+./client/node_modules/call-bind-apply-helpers/README.md
+./client/node_modules/call-bind-apply-helpers/package.json
+./client/node_modules/call-bind-apply-helpers/tsconfig.json
+./client/node_modules/call-bind-apply-helpers/functionApply.d.ts
+./client/node_modules/call-bind-apply-helpers/index.d.ts
+./client/node_modules/call-bind-apply-helpers/applyBind.d.ts
+./client/node_modules/call-bind-apply-helpers/actualApply.d.ts
+./client/node_modules/nanoid
+./client/node_modules/nanoid/LICENSE
+./client/node_modules/nanoid/bin
+./client/node_modules/nanoid/index.d.cts
+./client/node_modules/nanoid/index.browser.js
+./client/node_modules/nanoid/async
+./client/node_modules/nanoid/index.js
+./client/node_modules/nanoid/README.md
+./client/node_modules/nanoid/non-secure
+./client/node_modules/nanoid/package.json
+./client/node_modules/nanoid/index.browser.cjs
+./client/node_modules/nanoid/index.cjs
+./client/node_modules/nanoid/url-alphabet
+./client/node_modules/nanoid/nanoid.js
+./client/node_modules/nanoid/index.d.ts
+./client/node_modules/acorn
+./client/node_modules/acorn/LICENSE
+./client/node_modules/acorn/bin
+./client/node_modules/acorn/CHANGELOG.md
+./client/node_modules/acorn/dist
+./client/node_modules/acorn/README.md
+./client/node_modules/acorn/package.json
+./client/node_modules/file-entry-cache
+./client/node_modules/file-entry-cache/LICENSE
+./client/node_modules/file-entry-cache/dist
+./client/node_modules/file-entry-cache/README.md
+./client/node_modules/file-entry-cache/package.json
+./client/node_modules/hashery
+./client/node_modules/hashery/LICENSE
+./client/node_modules/hashery/dist
+./client/node_modules/hashery/README.md
+./client/node_modules/hashery/package.json
+./client/node_modules/rolldown
+./client/node_modules/rolldown/THIRD-PARTY-LICENSE
+./client/node_modules/rolldown/LICENSE
+./client/node_modules/rolldown/bin
+./client/node_modules/rolldown/dist
+./client/node_modules/rolldown/README.md
+./client/node_modules/rolldown/package.json
+./client/node_modules/hermes-parser
+./client/node_modules/hermes-parser/LICENSE
+./client/node_modules/hermes-parser/dist
+./client/node_modules/hermes-parser/README.md
+./client/node_modules/hermes-parser/package.json
+./client/node_modules/gensync
+./client/node_modules/gensync/LICENSE
+./client/node_modules/gensync/test
+./client/node_modules/gensync/index.js
+./client/node_modules/gensync/README.md
+./client/node_modules/gensync/index.js.flow
+./client/node_modules/gensync/package.json
+./client/node_modules/proxy-from-env
+./client/node_modules/proxy-from-env/LICENSE
+./client/node_modules/proxy-from-env/index.js
+./client/node_modules/proxy-from-env/README.md
+./client/node_modules/proxy-from-env/package.json
+./client/node_modules/proxy-from-env/index.cjs
+./client/node_modules/ignore
+./client/node_modules/ignore/index.js
+./client/node_modules/ignore/legacy.js
+./client/node_modules/ignore/README.md
+./client/node_modules/ignore/package.json
+./client/node_modules/ignore/index.d.ts
+./client/node_modules/ignore/LICENSE-MIT
+./client/node_modules/esrecurse
+./client/node_modules/esrecurse/esrecurse.js
+./client/node_modules/esrecurse/README.md
+./client/node_modules/esrecurse/gulpfile.babel.js
+./client/node_modules/esrecurse/package.json
+./client/node_modules/@tailwindcss
+./client/node_modules/@tailwindcss/oxide
+./client/node_modules/@tailwindcss/oxide-wasm32-wasi
+./client/node_modules/@tailwindcss/vite
+./client/node_modules/@tailwindcss/oxide-darwin-arm64
+./client/node_modules/@tailwindcss/node
+./client/node_modules/magic-string
+./client/node_modules/magic-string/LICENSE
+./client/node_modules/magic-string/dist
+./client/node_modules/magic-string/README.md
+./client/node_modules/magic-string/package.json
+./client/node_modules/picomatch
+./client/node_modules/picomatch/LICENSE
+./client/node_modules/picomatch/index.js
+./client/node_modules/picomatch/README.md
+./client/node_modules/picomatch/posix.js
+./client/node_modules/picomatch/package.json
+./client/node_modules/picomatch/lib
+./client/node_modules/function-bind
+./client/node_modules/function-bind/LICENSE
+./client/node_modules/function-bind/test
+./client/node_modules/function-bind/CHANGELOG.md
+./client/node_modules/function-bind/index.js
+./client/node_modules/function-bind/README.md
+./client/node_modules/function-bind/package.json
+./client/node_modules/function-bind/implementation.js
+./client/node_modules/is-glob
+./client/node_modules/is-glob/LICENSE
+./client/node_modules/is-glob/index.js
+./client/node_modules/is-glob/README.md
+./client/node_modules/is-glob/package.json
+./client/node_modules/flat-cache
+./client/node_modules/flat-cache/LICENSE
+./client/node_modules/flat-cache/dist
+./client/node_modules/flat-cache/README.md
+./client/node_modules/flat-cache/package.json
+./client/node_modules/baseline-browser-mapping
+./client/node_modules/baseline-browser-mapping/dist
+./client/node_modules/baseline-browser-mapping/README.md
+./client/node_modules/baseline-browser-mapping/package.json
+./client/node_modules/baseline-browser-mapping/LICENSE.txt
+./client/node_modules/es-define-property
+./client/node_modules/es-define-property/LICENSE
+./client/node_modules/es-define-property/test
+./client/node_modules/es-define-property/CHANGELOG.md
+./client/node_modules/es-define-property/index.js
+./client/node_modules/es-define-property/README.md
+./client/node_modules/es-define-property/package.json
+./client/node_modules/es-define-property/tsconfig.json
+./client/node_modules/es-define-property/index.d.ts
+./client/node_modules/postcss
+./client/node_modules/postcss/LICENSE
+./client/node_modules/postcss/README.md
+./client/node_modules/postcss/package.json
+./client/node_modules/postcss/lib
+./client/node_modules/p-locate
+./client/node_modules/p-locate/license
+./client/node_modules/p-locate/index.js
+./client/node_modules/p-locate/readme.md
+./client/node_modules/p-locate/package.json
+./client/node_modules/p-locate/index.d.ts
+./client/node_modules/get-intrinsic
+./client/node_modules/get-intrinsic/LICENSE
+./client/node_modules/get-intrinsic/test
+./client/node_modules/get-intrinsic/CHANGELOG.md
+./client/node_modules/get-intrinsic/index.js
+./client/node_modules/get-intrinsic/README.md
+./client/node_modules/get-intrinsic/package.json
+./client/node_modules/keyv
+./client/node_modules/keyv/LICENSE
+./client/node_modules/keyv/dist
+./client/node_modules/keyv/README.md
+./client/node_modules/keyv/package.json
+./client/node_modules/eslint-visitor-keys
+./client/node_modules/eslint-visitor-keys/LICENSE
+./client/node_modules/eslint-visitor-keys/dist
+./client/node_modules/eslint-visitor-keys/README.md
+./client/node_modules/eslint-visitor-keys/package.json
+./client/node_modules/eslint-visitor-keys/lib
+./client/node_modules/scheduler
+./client/node_modules/scheduler/unstable_mock.js
+./client/node_modules/scheduler/LICENSE
+./client/node_modules/scheduler/index.js
+./client/node_modules/scheduler/unstable_post_task.js
+./client/node_modules/scheduler/README.md
+./client/node_modules/scheduler/package.json
+./client/node_modules/scheduler/index.native.js
+./client/node_modules/scheduler/cjs
+./client/node_modules/eslint-plugin-react-hooks
+./client/node_modules/eslint-plugin-react-hooks/LICENSE
+./client/node_modules/eslint-plugin-react-hooks/index.js
+./client/node_modules/eslint-plugin-react-hooks/README.md
+./client/node_modules/eslint-plugin-react-hooks/package.json
+./client/node_modules/eslint-plugin-react-hooks/index.d.ts
+./client/node_modules/eslint-plugin-react-hooks/cjs
+./client/node_modules/@humanwhocodes
+./client/node_modules/@humanwhocodes/retry
+./client/node_modules/@humanwhocodes/module-importer
+./client/node_modules/combined-stream
+./client/node_modules/combined-stream/License
+./client/node_modules/combined-stream/Readme.md
+./client/node_modules/combined-stream/yarn.lock
+./client/node_modules/combined-stream/package.json
+./client/node_modules/combined-stream/lib
+./client/node_modules/dunder-proto
+./client/node_modules/dunder-proto/get.d.ts
+./client/node_modules/dunder-proto/set.d.ts
+./client/node_modules/dunder-proto/LICENSE
+./client/node_modules/dunder-proto/test
+./client/node_modules/dunder-proto/CHANGELOG.md
+./client/node_modules/dunder-proto/set.js
+./client/node_modules/dunder-proto/README.md
+./client/node_modules/dunder-proto/package.json
+./client/node_modules/dunder-proto/get.js
+./client/node_modules/dunder-proto/tsconfig.json
+./client/node_modules/hasown
+./client/node_modules/hasown/LICENSE
+./client/node_modules/hasown/CHANGELOG.md
+./client/node_modules/hasown/index.js
+./client/node_modules/hasown/README.md
+./client/node_modules/hasown/package.json
+./client/node_modules/hasown/tsconfig.json
+./client/node_modules/hasown/index.d.ts
+./client/node_modules/hasown/eslint.config.mjs
+./client/node_modules/p-limit
+./client/node_modules/p-limit/license
+./client/node_modules/p-limit/index.js
+./client/node_modules/p-limit/readme.md
+./client/node_modules/p-limit/package.json
+./client/node_modules/p-limit/index.d.ts
+./client/node_modules/mime-types
+./client/node_modules/mime-types/LICENSE
+./client/node_modules/mime-types/HISTORY.md
+./client/node_modules/mime-types/index.js
+./client/node_modules/mime-types/README.md
+./client/node_modules/mime-types/package.json
+./client/node_modules/json-schema-traverse
+./client/node_modules/json-schema-traverse/LICENSE
+./client/node_modules/json-schema-traverse/spec
+./client/node_modules/json-schema-traverse/index.js
+./client/node_modules/json-schema-traverse/README.md
+./client/node_modules/json-schema-traverse/package.json
+./client/node_modules/@isaacs
+./client/node_modules/@isaacs/nonrecursive-glob-match
+./client/node_modules/natural-compare
+./client/node_modules/natural-compare/index.js
+./client/node_modules/natural-compare/README.md
+./client/node_modules/natural-compare/package.json
+./client/node_modules/esutils
+./client/node_modules/esutils/README.md
+./client/node_modules/esutils/LICENSE.BSD
+./client/node_modules/esutils/package.json
+./client/node_modules/esutils/lib
+./client/node_modules/find-up
+./client/node_modules/find-up/license
+./client/node_modules/find-up/index.js
+./client/node_modules/find-up/readme.md
+./client/node_modules/find-up/package.json
+./client/node_modules/find-up/index.d.ts
+./client/node_modules/@vitejs
+./client/node_modules/@vitejs/plugin-react
+./client/node_modules/enhanced-resolve
+./client/node_modules/enhanced-resolve/types
+./client/node_modules/enhanced-resolve/LICENSE
+./client/node_modules/enhanced-resolve/types.d.ts
+./client/node_modules/enhanced-resolve/README.md
+./client/node_modules/enhanced-resolve/package.json
+./client/node_modules/enhanced-resolve/lib
+./client/node_modules/fdir
+./client/node_modules/fdir/LICENSE
+./client/node_modules/fdir/dist
+./client/node_modules/fdir/README.md
+./client/node_modules/fdir/package.json
+./client/node_modules/path-key
+./client/node_modules/path-key/license
+./client/node_modules/path-key/index.js
+./client/node_modules/path-key/readme.md
+./client/node_modules/path-key/package.json
+./client/node_modules/path-key/index.d.ts
+./client/node_modules/@keyv
+./client/node_modules/@keyv/bigmap
+./client/node_modules/@keyv/serialize
+./client/node_modules/brace-expansion
+./client/node_modules/brace-expansion/LICENSE
+./client/node_modules/brace-expansion/dist
+./client/node_modules/brace-expansion/README.md
+./client/node_modules/brace-expansion/package.json
+./client/node_modules/json-stable-stringify-without-jsonify
+./client/node_modules/json-stable-stringify-without-jsonify/LICENSE
+./client/node_modules/json-stable-stringify-without-jsonify/test
+./client/node_modules/json-stable-stringify-without-jsonify/example
+./client/node_modules/json-stable-stringify-without-jsonify/index.js
+./client/node_modules/json-stable-stringify-without-jsonify/readme.markdown
+./client/node_modules/json-stable-stringify-without-jsonify/package.json
+./client/node_modules/react-dom
+./client/node_modules/react-dom/client.js
+./client/node_modules/react-dom/react-dom.react-server.js
+./client/node_modules/react-dom/server.edge.js
+./client/node_modules/react-dom/server.bun.js
+./client/node_modules/react-dom/LICENSE
+./client/node_modules/react-dom/static.node.js
+./client/node_modules/react-dom/server.js
+./client/node_modules/react-dom/static.react-server.js
+./client/node_modules/react-dom/server.browser.js
+./client/node_modules/react-dom/index.js
+./client/node_modules/react-dom/README.md
+./client/node_modules/react-dom/client.react-server.js
+./client/node_modules/react-dom/package.json
+./client/node_modules/react-dom/profiling.js
+./client/node_modules/react-dom/static.browser.js
+./client/node_modules/react-dom/server.react-server.js
+./client/node_modules/react-dom/profiling.react-server.js
+./client/node_modules/react-dom/static.edge.js
+./client/node_modules/react-dom/test-utils.js
+./client/node_modules/react-dom/static.js
+./client/node_modules/react-dom/server.node.js
+./client/node_modules/react-dom/cjs
+./client/node_modules/word-wrap
+./client/node_modules/word-wrap/LICENSE
+./client/node_modules/word-wrap/index.js
+./client/node_modules/word-wrap/README.md
+./client/node_modules/word-wrap/package.json
+./client/node_modules/word-wrap/index.d.ts
+./client/node_modules/has-symbols
+./client/node_modules/has-symbols/LICENSE
+./client/node_modules/has-symbols/test
+./client/node_modules/has-symbols/CHANGELOG.md
+./client/node_modules/has-symbols/index.js
+./client/node_modules/has-symbols/shams.js
+./client/node_modules/has-symbols/README.md
+./client/node_modules/has-symbols/package.json
+./client/node_modules/has-symbols/tsconfig.json
+./client/node_modules/has-symbols/shams.d.ts
+./client/node_modules/has-symbols/index.d.ts
+./client/node_modules/picocolors
+./client/node_modules/picocolors/LICENSE
+./client/node_modules/picocolors/types.d.ts
+./client/node_modules/picocolors/picocolors.js
+./client/node_modules/picocolors/README.md
+./client/node_modules/picocolors/package.json
+./client/node_modules/picocolors/picocolors.browser.js
+./client/node_modules/picocolors/picocolors.d.ts
+./client/node_modules/semver
+./client/node_modules/semver/LICENSE
+./client/node_modules/semver/bin
+./client/node_modules/semver/semver.js
+./client/node_modules/semver/README.md
+./client/node_modules/semver/package.json
+./client/node_modules/semver/range.bnf
+./client/node_modules/vite
+./client/node_modules/vite/misc
+./client/node_modules/vite/LICENSE.md
+./client/node_modules/vite/types
+./client/node_modules/vite/bin
+./client/node_modules/vite/dist
+./client/node_modules/vite/README.md
+./client/node_modules/vite/package.json
+./client/node_modules/vite/client.d.ts
+./client/node_modules/hermes-estree
+./client/node_modules/hermes-estree/LICENSE
+./client/node_modules/hermes-estree/dist
+./client/node_modules/hermes-estree/README.md
+./client/node_modules/hermes-estree/package.json
+./client/node_modules/minimatch
+./client/node_modules/minimatch/LICENSE.md
+./client/node_modules/minimatch/dist
+./client/node_modules/minimatch/README.md
+./client/node_modules/minimatch/package.json
+./client/node_modules/hookified
+./client/node_modules/hookified/LICENSE
+./client/node_modules/hookified/dist
+./client/node_modules/hookified/README.md
+./client/node_modules/hookified/package.json
+./client/node_modules/estraverse
+./client/node_modules/estraverse/estraverse.js
+./client/node_modules/estraverse/README.md
+./client/node_modules/estraverse/LICENSE.BSD
+./client/node_modules/estraverse/package.json
+./client/node_modules/estraverse/gulpfile.js
+./client/node_modules/eslint-plugin-react-refresh
+./client/node_modules/eslint-plugin-react-refresh/LICENSE
+./client/node_modules/eslint-plugin-react-refresh/index.js
+./client/node_modules/eslint-plugin-react-refresh/README.md
+./client/node_modules/eslint-plugin-react-refresh/package.json
+./client/node_modules/eslint-plugin-react-refresh/index.d.ts
+./client/node_modules/js-tokens
+./client/node_modules/js-tokens/LICENSE
+./client/node_modules/js-tokens/CHANGELOG.md
+./client/node_modules/js-tokens/index.js
+./client/node_modules/js-tokens/README.md
+./client/node_modules/js-tokens/package.json
+./client/node_modules/zod-validation-error
+./client/node_modules/zod-validation-error/LICENSE
+./client/node_modules/zod-validation-error/README.v3.md
+./client/node_modules/zod-validation-error/README.md
+./client/node_modules/zod-validation-error/v4
+./client/node_modules/zod-validation-error/package.json
+./client/node_modules/zod-validation-error/v3
+./client/node_modules/acorn-jsx
+./client/node_modules/acorn-jsx/LICENSE
+./client/node_modules/acorn-jsx/xhtml.js
+./client/node_modules/acorn-jsx/index.js
+./client/node_modules/acorn-jsx/README.md
+./client/node_modules/acorn-jsx/package.json
+./client/node_modules/acorn-jsx/index.d.ts
+./client/node_modules/@babel
+./client/node_modules/@babel/helper-string-parser
+./client/node_modules/@babel/helper-validator-option
+./client/node_modules/@babel/types
+./client/node_modules/@babel/core
+./client/node_modules/@babel/helper-globals
+./client/node_modules/@babel/template
+./client/node_modules/@babel/helper-module-transforms
+./client/node_modules/@babel/parser
+./client/node_modules/@babel/generator
+./client/node_modules/@babel/helper-validator-identifier
+./client/node_modules/@babel/helper-compilation-targets
+./client/node_modules/@babel/code-frame
+./client/node_modules/@babel/traverse
+./client/node_modules/@babel/helper-module-imports
+./client/node_modules/@babel/compat-data
+./client/node_modules/@babel/helpers
+./client/node_modules/@humanfs
+./client/node_modules/@humanfs/types
+./client/node_modules/@humanfs/core
+./client/node_modules/@humanfs/node
+./client/node_modules/levn
+./client/node_modules/levn/LICENSE
+./client/node_modules/levn/README.md
+./client/node_modules/levn/package.json
+./client/node_modules/levn/lib
+./client/node_modules/yocto-queue
+./client/node_modules/yocto-queue/license
+./client/node_modules/yocto-queue/index.js
+./client/node_modules/yocto-queue/readme.md
+./client/node_modules/yocto-queue/package.json
+./client/node_modules/yocto-queue/index.d.ts
+./client/node_modules/json5
+./client/node_modules/json5/LICENSE.md
+./client/node_modules/json5/dist
+./client/node_modules/json5/README.md
+./client/node_modules/json5/package.json
+./client/node_modules/json5/lib
+./client/node_modules/update-browserslist-db
+./client/node_modules/update-browserslist-db/check-npm-version.js
+./client/node_modules/update-browserslist-db/LICENSE
+./client/node_modules/update-browserslist-db/index.js
+./client/node_modules/update-browserslist-db/README.md
+./client/node_modules/update-browserslist-db/package.json
+./client/node_modules/update-browserslist-db/cli.js
+./client/node_modules/update-browserslist-db/utils.js
+./client/node_modules/update-browserslist-db/index.d.ts
+./client/node_modules/optionator
+./client/node_modules/optionator/LICENSE
+./client/node_modules/optionator/CHANGELOG.md
+./client/node_modules/optionator/README.md
+./client/node_modules/optionator/package.json
+./client/node_modules/optionator/lib
+./client/node_modules/convert-source-map
+./client/node_modules/convert-source-map/LICENSE
+./client/node_modules/convert-source-map/index.js
+./client/node_modules/convert-source-map/README.md
+./client/node_modules/convert-source-map/package.json
+./client/node_modules/uri-js
+./client/node_modules/uri-js/LICENSE
+./client/node_modules/uri-js/dist
+./client/node_modules/uri-js/README.md
+./client/node_modules/uri-js/yarn.lock
+./client/node_modules/uri-js/package.json
+./client/node_modules/get-proto
+./client/node_modules/get-proto/Reflect.getPrototypeOf.d.ts
+./client/node_modules/get-proto/LICENSE
+./client/node_modules/get-proto/test
+./client/node_modules/get-proto/CHANGELOG.md
+./client/node_modules/get-proto/Object.getPrototypeOf.js
+./client/node_modules/get-proto/Reflect.getPrototypeOf.js
+./client/node_modules/get-proto/index.js
+./client/node_modules/get-proto/README.md
+./client/node_modules/get-proto/Object.getPrototypeOf.d.ts
+./client/node_modules/get-proto/package.json
+./client/node_modules/get-proto/tsconfig.json
+./client/node_modules/get-proto/index.d.ts
+./client/node_modules/form-data
+./client/node_modules/form-data/License
+./client/node_modules/form-data/CHANGELOG.md
+./client/node_modules/form-data/README.md
+./client/node_modules/form-data/package.json
+./client/node_modules/form-data/lib
+./client/node_modules/form-data/index.d.ts
+./client/node_modules/delayed-stream
+./client/node_modules/delayed-stream/License
+./client/node_modules/delayed-stream/Makefile
+./client/node_modules/delayed-stream/Readme.md
+./client/node_modules/delayed-stream/package.json
+./client/node_modules/delayed-stream/lib
+./client/node_modules/react-router-dom
+./client/node_modules/react-router-dom/LICENSE.md
+./client/node_modules/react-router-dom/dist
+./client/node_modules/react-router-dom/README.md
+./client/node_modules/react-router-dom/package.json
+./client/node_modules/cross-spawn
+./client/node_modules/cross-spawn/LICENSE
+./client/node_modules/cross-spawn/index.js
+./client/node_modules/cross-spawn/README.md
+./client/node_modules/cross-spawn/package.json
+./client/node_modules/cross-spawn/lib
+./client/node_modules/asynckit
+./client/node_modules/asynckit/stream.js
+./client/node_modules/asynckit/LICENSE
+./client/node_modules/asynckit/index.js
+./client/node_modules/asynckit/README.md
+./client/node_modules/asynckit/parallel.js
+./client/node_modules/asynckit/serialOrdered.js
+./client/node_modules/asynckit/package.json
+./client/node_modules/asynckit/lib
+./client/node_modules/asynckit/bench.js
+./client/node_modules/asynckit/serial.js
+./client/node_modules/espree
+./client/node_modules/espree/LICENSE
+./client/node_modules/espree/dist
+./client/node_modules/espree/README.md
+./client/node_modules/espree/package.json
+./client/node_modules/espree/lib
+./client/node_modules/espree/espree.js
+./client/node_modules/eslint
+./client/node_modules/eslint/messages
+./client/node_modules/eslint/LICENSE
+./client/node_modules/eslint/bin
+./client/node_modules/eslint/README.md
+./client/node_modules/eslint/package.json
+./client/node_modules/eslint/lib
+./client/node_modules/eslint/conf
+./client/node_modules/esquery
+./client/node_modules/esquery/dist
+./client/node_modules/esquery/README.md
+./client/node_modules/esquery/package.json
+./client/node_modules/esquery/license.txt
+./client/node_modules/esquery/parser.js
+./client/node_modules/cookie
+./client/node_modules/cookie/LICENSE
+./client/node_modules/cookie/dist
+./client/node_modules/cookie/README.md
+./client/node_modules/cookie/package.json
+./client/node_modules/fast-levenshtein
+./client/node_modules/fast-levenshtein/LICENSE.md
+./client/node_modules/fast-levenshtein/README.md
+./client/node_modules/fast-levenshtein/package.json
+./client/node_modules/fast-levenshtein/levenshtein.js
+./client/node_modules/gopd
+./client/node_modules/gopd/gOPD.js
+./client/node_modules/gopd/LICENSE
+./client/node_modules/gopd/test
+./client/node_modules/gopd/CHANGELOG.md
+./client/node_modules/gopd/index.js
+./client/node_modules/gopd/gOPD.d.ts
+./client/node_modules/gopd/README.md
+./client/node_modules/gopd/package.json
+./client/node_modules/gopd/tsconfig.json
+./client/node_modules/gopd/index.d.ts
+./client/node_modules/https-proxy-agent
+./client/node_modules/https-proxy-agent/dist
+./client/node_modules/https-proxy-agent/README.md
+./client/node_modules/https-proxy-agent/package.json
+./client/node_modules/yallist
+./client/node_modules/yallist/yallist.js
+./client/node_modules/yallist/LICENSE
+./client/node_modules/yallist/README.md
+./client/node_modules/yallist/package.json
+./client/node_modules/yallist/iterator.js
+./client/node_modules/@jridgewell
+./client/node_modules/@jridgewell/sourcemap-codec
+./client/node_modules/@jridgewell/trace-mapping
+./client/node_modules/@jridgewell/gen-mapping
+./client/node_modules/@jridgewell/resolve-uri
+./client/node_modules/@jridgewell/remapping
+./client/node_modules/follow-redirects
+./client/node_modules/follow-redirects/LICENSE
+./client/node_modules/follow-redirects/https.js
+./client/node_modules/follow-redirects/index.js
+./client/node_modules/follow-redirects/README.md
+./client/node_modules/follow-redirects/package.json
+./client/node_modules/follow-redirects/http.js
+./client/node_modules/follow-redirects/debug.js
+./client/node_modules/@cacheable
+./client/node_modules/@cacheable/memory
+./client/node_modules/@cacheable/utils
+./client/node_modules/tailwindcss
+./client/node_modules/tailwindcss/theme.css
+./client/node_modules/tailwindcss/LICENSE
+./client/node_modules/tailwindcss/dist
+./client/node_modules/tailwindcss/index.css
+./client/node_modules/tailwindcss/README.md
+./client/node_modules/tailwindcss/package.json
+./client/node_modules/tailwindcss/preflight.css
+./client/node_modules/tailwindcss/utilities.css
+./client/node_modules/is-extglob
+./client/node_modules/is-extglob/LICENSE
+./client/node_modules/is-extglob/index.js
+./client/node_modules/is-extglob/README.md
+./client/node_modules/is-extglob/package.json
+./client/node_modules/set-cookie-parser
+./client/node_modules/set-cookie-parser/LICENSE
+./client/node_modules/set-cookie-parser/README.md
+./client/node_modules/set-cookie-parser/package.json
+./client/node_modules/set-cookie-parser/lib
+./client/node_modules/caniuse-lite
+./client/node_modules/caniuse-lite/LICENSE
+./client/node_modules/caniuse-lite/dist
+./client/node_modules/caniuse-lite/README.md
+./client/node_modules/caniuse-lite/package.json
+./client/node_modules/caniuse-lite/data
+./client/node_modules/@oxc-project
+./client/node_modules/@oxc-project/types
+./client/node_modules/deep-is
+./client/node_modules/deep-is/LICENSE
+./client/node_modules/deep-is/test
+./client/node_modules/deep-is/example
+./client/node_modules/deep-is/index.js
+./client/node_modules/deep-is/README.markdown
+./client/node_modules/deep-is/package.json
+./client/node_modules/es-set-tostringtag
+./client/node_modules/es-set-tostringtag/LICENSE
+./client/node_modules/es-set-tostringtag/test
+./client/node_modules/es-set-tostringtag/CHANGELOG.md
+./client/node_modules/es-set-tostringtag/index.js
+./client/node_modules/es-set-tostringtag/README.md
+./client/node_modules/es-set-tostringtag/package.json
+./client/node_modules/es-set-tostringtag/tsconfig.json
+./client/node_modules/es-set-tostringtag/index.d.ts
+./client/node_modules/react
+./client/node_modules/react/react.react-server.js
+./client/node_modules/react/LICENSE
+./client/node_modules/react/jsx-runtime.react-server.js
+./client/node_modules/react/jsx-runtime.js
+./client/node_modules/react/index.js
+./client/node_modules/react/README.md
+./client/node_modules/react/package.json
+./client/node_modules/react/jsx-dev-runtime.react-server.js
+./client/node_modules/react/compiler-runtime.js
+./client/node_modules/react/jsx-dev-runtime.js
+./client/node_modules/react/cjs
+./client/node_modules/axios
+./client/node_modules/axios/LICENSE
+./client/node_modules/axios/CHANGELOG.md
+./client/node_modules/axios/dist
+./client/node_modules/axios/index.d.cts
+./client/node_modules/axios/index.js
+./client/node_modules/axios/README.md
+./client/node_modules/axios/package.json
+./client/node_modules/axios/MIGRATION_GUIDE.md
+./client/node_modules/axios/lib
+./client/node_modules/axios/index.d.ts
+./client/node_modules/which
+./client/node_modules/which/LICENSE
+./client/node_modules/which/bin
+./client/node_modules/which/CHANGELOG.md
+./client/node_modules/which/README.md
+./client/node_modules/which/which.js
+./client/node_modules/which/package.json
+./client/node_modules/ajv
+./client/node_modules/ajv/LICENSE
+./client/node_modules/ajv/dist
+./client/node_modules/ajv/README.md
+./client/node_modules/ajv/package.json
+./client/node_modules/ajv/scripts
+./client/node_modules/ajv/lib
+./client/node_modules/@eslint-community
+./client/node_modules/@eslint-community/eslint-utils
+./client/node_modules/@eslint-community/regexpp
+./client/node_modules/type-check
+./client/node_modules/type-check/LICENSE
+./client/node_modules/type-check/README.md
+./client/node_modules/type-check/package.json
+./client/node_modules/type-check/lib
+./client/node_modules/locate-path
+./client/node_modules/locate-path/license
+./client/node_modules/locate-path/index.js
+./client/node_modules/locate-path/readme.md
+./client/node_modules/locate-path/package.json
+./client/node_modules/locate-path/index.d.ts
+./client/node_modules/graceful-fs
+./client/node_modules/graceful-fs/LICENSE.md
+./client/node_modules/graceful-fs/polyfills.js
+./client/node_modules/graceful-fs/README.md
+./client/node_modules/graceful-fs/graceful-fs.js
+./client/node_modules/graceful-fs/package.json
+./client/node_modules/graceful-fs/clone.js
+./client/node_modules/graceful-fs/legacy-streams.js
+./client/node_modules/fsevents
+./client/node_modules/fsevents/fsevents.node
+./client/node_modules/fsevents/LICENSE
+./client/node_modules/fsevents/fsevents.js
+./client/node_modules/fsevents/fsevents.d.ts
+./client/node_modules/fsevents/README.md
+./client/node_modules/fsevents/package.json
+./client/node_modules/fast-deep-equal
+./client/node_modules/fast-deep-equal/LICENSE
+./client/node_modules/fast-deep-equal/react.js
+./client/node_modules/fast-deep-equal/index.js
+./client/node_modules/fast-deep-equal/react.d.ts
+./client/node_modules/fast-deep-equal/README.md
+./client/node_modules/fast-deep-equal/package.json
+./client/node_modules/fast-deep-equal/es6
+./client/node_modules/fast-deep-equal/index.d.ts
+./client/node_modules/shebang-command
+./client/node_modules/shebang-command/license
+./client/node_modules/shebang-command/index.js
+./client/node_modules/shebang-command/readme.md
+./client/node_modules/shebang-command/package.json
+./client/node_modules/react-router
+./client/node_modules/react-router/LICENSE.md
+./client/node_modules/react-router/CHANGELOG.md
+./client/node_modules/react-router/dist
+./client/node_modules/react-router/docs
+./client/node_modules/react-router/README.md
+./client/node_modules/react-router/package.json
+./client/node_modules/electron-to-chromium
+./client/node_modules/electron-to-chromium/full-versions.json
+./client/node_modules/electron-to-chromium/LICENSE
+./client/node_modules/electron-to-chromium/full-chromium-versions.js
+./client/node_modules/electron-to-chromium/versions.json
+./client/node_modules/electron-to-chromium/index.js
+./client/node_modules/electron-to-chromium/full-chromium-versions.json
+./client/node_modules/electron-to-chromium/README.md
+./client/node_modules/electron-to-chromium/versions.js
+./client/node_modules/electron-to-chromium/chromium-versions.json
+./client/node_modules/electron-to-chromium/package.json
+./client/node_modules/electron-to-chromium/chromium-versions.js
+./client/node_modules/electron-to-chromium/full-versions.js
+./client/node_modules/debug
+./client/node_modules/debug/LICENSE
+./client/node_modules/debug/README.md
+./client/node_modules/debug/package.json
+./client/node_modules/debug/src
+./client/node_modules/glob-parent
+./client/node_modules/glob-parent/LICENSE
+./client/node_modules/glob-parent/index.js
+./client/node_modules/glob-parent/README.md
+./client/node_modules/glob-parent/package.json
+./client/node_modules/lightningcss
+./client/node_modules/lightningcss/LICENSE
+./client/node_modules/lightningcss/README.md
+./client/node_modules/lightningcss/package.json
+./client/node_modules/lightningcss/node
+./client/node_modules/source-map-js
+./client/node_modules/source-map-js/LICENSE
+./client/node_modules/source-map-js/README.md
+./client/node_modules/source-map-js/package.json
+./client/node_modules/source-map-js/source-map.js
+./client/node_modules/source-map-js/lib
+./client/node_modules/source-map-js/source-map.d.ts
+./client/node_modules/mime-db
+./client/node_modules/mime-db/db.json
+./client/node_modules/mime-db/LICENSE
+./client/node_modules/mime-db/HISTORY.md
+./client/node_modules/mime-db/index.js
+./client/node_modules/mime-db/README.md
+./client/node_modules/mime-db/package.json
+./client/node_modules/isexe
+./client/node_modules/isexe/LICENSE
+./client/node_modules/isexe/test
+./client/node_modules/isexe/index.js
+./client/node_modules/isexe/README.md
+./client/node_modules/isexe/package.json
+./client/node_modules/isexe/windows.js
+./client/node_modules/isexe/mode.js
+./client/node_modules/es-object-atoms
+./client/node_modules/es-object-atoms/LICENSE
+./client/node_modules/es-object-atoms/test
+./client/node_modules/es-object-atoms/CHANGELOG.md
+./client/node_modules/es-object-atoms/ToObject.d.ts
+./client/node_modules/es-object-atoms/index.js
+./client/node_modules/es-object-atoms/RequireObjectCoercible.js
+./client/node_modules/es-object-atoms/README.md
+./client/node_modules/es-object-atoms/RequireObjectCoercible.d.ts
+./client/node_modules/es-object-atoms/package.json
+./client/node_modules/es-object-atoms/isObject.js
+./client/node_modules/es-object-atoms/isObject.d.ts
+./client/node_modules/es-object-atoms/tsconfig.json
+./client/node_modules/es-object-atoms/index.d.ts
+./client/node_modules/es-object-atoms/ToObject.js
+./client/vite.config.js
+./client/README.md
+./client/public
+./client/public/icons.svg
+./client/public/favicon.svg
+./client/package-lock.json
+./client/package.json
+./client/eslint.config.js
+./client/src
+./client/src/App.css
+./client/src/index.css
+./client/src/components
+./client/src/components/ToolCard.jsx
+./client/src/components/Navbar.jsx
+./client/src/components/AddToolModal.jsx
+./client/src/main.jsx
+./client/src/App.jsx
+./client/src/api
+./client/src/api/axiosClient.js
+./client/src/assets
+./client/src/assets/hero.png
+./client/src/assets/vite.svg
+./client/src/assets/react.svg
+./client/src/pages
+./client/src/pages/Catalog.jsx
+./client/src/pages/Login.jsx
+./routes
+./routes/borrowRequestRoutes.ts
+./routes/toolRoutes.ts
+./routes/authRoutes.ts
+=== CODE ===
+==> ./middleware/errorHandlers.ts <==
+import type { Request, Response, NextFunction } from 'express';
+
+export function notFound(req: Request, res: Response): void {
+  res.status(404).json({ error: `Not Found: ${req.method} ${req.originalUrl}` });
+}
+
+export function errorHandler(
+  err: Error & { status?: number; statusCode?: number },
+  _req: Request,
+  res: Response,
+  _next: NextFunction
+): void {
+  const status = err.status ?? err.statusCode ?? 500;
+
+  if (status >= 500) {
+    console.error('[error]', err);
+  }
+
+  const exposeMessage = status < 500 || process.env.NODE_ENV !== 'production';
+  res.status(status).json({
+    error: exposeMessage ? err.message || 'Internal Server Error' : 'Internal Server Error',
+  });
+}
+
+==> ./middleware/auth.ts <==
+import type { Request, Response, NextFunction } from 'express';
+import jwt, { type JwtPayload } from 'jsonwebtoken';
+import User from '../models/User.ts';
+
+export default async function requireAuth(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<Response | void> {
+  try {
+    const header = req.headers.authorization || '';
+    const [scheme, token] = header.split(' ');
+
+    if (scheme !== 'Bearer' || !token) {
+      return res.status(401).json({ error: 'Missing or malformed Authorization header. Missing Token' });
+    }
+
+    const payload = jwt.verify(token, process.env.JWT_SECRET as string) as JwtPayload;
+    const user = await User.findById(payload.sub);
+    if (!user) {
+      return res.status(401).json({ error: 'User no longer exists' });
+    }
+
+    req.user = user;
+    req.userId = user._id;
+    next();
+  } catch (err) {
+    const error = err as Error;
+    if (error.name === 'TokenExpiredError') {
+      return res.status(401).json({ error: 'Token expired' });
+    }
+    if (error.name === 'JsonWebTokenError') {
+      return res.status(401).json({ error: 'Invalid token' });
+    }
+    next(err);
+  }
+}
+
+==> ./types/express.d.ts <==
+import type { Types } from 'mongoose';
+import type { UserDocument } from '../models/User.js';
+
+declare global {
+  namespace Express {
+    interface Request {
+      user?: UserDocument;
+      userId?: Types.ObjectId;
+    }
+  }
+}
+
+export {};
+
+==> ./config/env.ts <==
+const REQUIRED_ENV = ['MONGODB_URI', 'DB_NAME', 'JWT_SECRET'] as const;
+
+type RequiredEnvVar = (typeof REQUIRED_ENV)[number];
+
+export interface AppEnv {
+  NODE_ENV: 'development' | 'test' | 'production';
+  PORT: number;
+  MONGODB_URI: string;
+  DB_NAME: string;
+  JWT_SECRET: string;
+}
+
+export function loadEnv(): AppEnv {
+  const missing = REQUIRED_ENV.filter((key: RequiredEnvVar) => !process.env[key]);
+  if (missing.length > 0) {
+    throw new Error(
+      `Missing required environment variable(s): ${missing.join(', ')}. ` +
+        `Copy .env.example to .env and fill it in.`
+    );
+  }
+
+  const nodeEnv = process.env.NODE_ENV;
+  const resolvedNodeEnv: AppEnv['NODE_ENV'] =
+    nodeEnv === 'production' || nodeEnv === 'test' ? nodeEnv : 'development';
+
+  const port = Number(process.env.PORT) || 8080;
+
+  return {
+    NODE_ENV: resolvedNodeEnv,
+    PORT: port,
+    MONGODB_URI: process.env.MONGODB_URI as string,
+    DB_NAME: process.env.DB_NAME as string,
+    JWT_SECRET: process.env.JWT_SECRET as string,
+  };
+}
+
+==> ./config/db.ts <==
+import mongoose from 'mongoose';
+
+export default async function connectDB(): Promise<void> {
+  const uri = process.env.MONGODB_URI;
+  const dbName = process.env.DB_NAME;
+  if (!uri) {
+    throw new Error('MONGODB_URI is not set. Copy .env.example to .env and fill it in.');
+  }
+  if (!dbName) {
+    throw new Error('DB_NAME is not set. Copy .env.example to .env and fill it in.');
+  }
+  await mongoose.connect(uri, { dbName });
+  console.log(`[db] Connected to MongoDB: ${mongoose.connection.name}`);
+}
+
+==> ./config/swagger.ts <==
+import swaggerJSDoc, { type Options } from 'swagger-jsdoc';
+
+const options: Options = {
+  definition: {
+    openapi: '3.0.3',
+    info: {
+      title: 'Campus Lost & Found API',
+      version: '2.0.0',
+      description:
+        'REST API for the Campus Lost & Found app. Users can sign up, sign in, and manage lost/found item posts.',
+    },
+    servers: [
+      { url: 'http://localhost:3000', description: 'Local development' },
+    ],
+    components: {
+      securitySchemes: {
+        bearerAuth: {
+          type: 'http',
+          scheme: 'bearer',
+          bearerFormat: 'JWT',
+        },
+      },
+      schemas: {
+        User: {
+          type: 'object',
+          properties: {
+            _id: { type: 'string', example: '66b1a2c3d4e5f6a7b8c9d0e1' },
+            name: { type: 'string', example: 'Jane Doe' },
+            email: { type: 'string', format: 'email', example: 'jane@example.com' },
+            createdAt: { type: 'string', format: 'date-time' },
+            updatedAt: { type: 'string', format: 'date-time' },
+          },
+        },
+        AuthResponse: {
+          type: 'object',
+          properties: {
+            token: { type: 'string', example: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...' },
+            user: { $ref: '#/components/schemas/User' },
+          },
+        },
+        SignupRequest: {
+          type: 'object',
+          required: ['name', 'email', 'password'],
+          properties: {
+            name: { type: 'string', example: 'Jane Doe' },
+            email: { type: 'string', format: 'email', example: 'jane@example.com' },
+            password: { type: 'string', minLength: 6, example: 'secret123' },
+          },
+        },
+        SigninRequest: {
+          type: 'object',
+          required: ['email', 'password'],
+          properties: {
+            email: { type: 'string', format: 'email', example: 'jane@example.com' },
+            password: { type: 'string', example: 'secret123' },
+          },
+        },
+        Item: {
+          type: 'object',
+          properties: {
+            _id: { type: 'string', example: '66b1a2c3d4e5f6a7b8c9d0e1' },
+            title: { type: 'string', example: 'Black Backpack' },
+            description: { type: 'string', example: 'Jansport, with a laptop inside.' },
+            type: { type: 'string', enum: ['Lost', 'Found'], example: 'Lost' },
+            category: {
+              type: 'string',
+              enum: ['Electronics', 'Clothing', 'Books', 'Accessories', 'Other'],
+              example: 'Accessories',
+            },
+            location: { type: 'string', example: 'Library, 2nd floor' },
+            date: { type: 'string', format: 'date-time' },
+            status: { type: 'string', enum: ['Open', 'Returned'], example: 'Open' },
+            owner: { type: 'string', example: '66b1a2c3d4e5f6a7b8c9d0e1' },
+            createdAt: { type: 'string', format: 'date-time' },
+            updatedAt: { type: 'string', format: 'date-time' },
+          },
+        },
+        ItemInput: {
+          type: 'object',
+          required: ['title', 'description', 'type', 'category', 'location', 'date'],
+          properties: {
+            title: { type: 'string', example: 'Black Backpack' },
+            description: { type: 'string', example: 'Jansport, with a laptop inside.' },
+            type: { type: 'string', enum: ['Lost', 'Found'], example: 'Lost' },
+            category: {
+              type: 'string',
+              enum: ['Electronics', 'Clothing', 'Books', 'Accessories', 'Other'],
+              example: 'Accessories',
+            },
+            location: { type: 'string', example: 'Library, 2nd floor' },
+            date: { type: 'string', format: 'date-time', example: '2026-10-15T14:30:00.000Z' },
+            status: { type: 'string', enum: ['Open', 'Returned'], example: 'Open' },
+          },
+        },
+        Error: {
+          type: 'object',
+          properties: {
+            error: { type: 'string', example: 'Not Found' },
+          },
+        },
+      },
+    },
+    tags: [
+      { name: 'Auth', description: 'Signup, signin, and current user' },
+      { name: 'Items', description: 'Lost & found item posts' },
+    ],
+  },
+  apis: ['./routes/*.ts', './dist/routes/*.js'],
+};
+
+const swaggerSpec = swaggerJSDoc(options);
+
+export default swaggerSpec;
+
+==> ./app.ts <==
+import express, { type Express, type Request, type Response } from 'express';
+import cors from 'cors';
+
+import authRoutes from './routes/authRoutes.ts';
+import borrowRequestRoutes from './routes/borrowRequestRoutes.ts';
+import toolRoutes from './routes/toolRoutes.ts';
+
+import { notFound, errorHandler } from './middleware/errorHandlers.ts';
+
+export function createApp(): Express {
+  const app = express();
+
+  app.set('trust proxy', 1);
+  app.disable('x-powered-by');
+
+  // app.use(cors());
+  app.use(cors({ origin: process.env.CLIENT_ORIGIN || true, credentials: true }));
+  app.use(express.json({ limit: '100kb' }));
+
+  app.get('/healthz', (_req: Request, res: Response) => {
+    res.json({ status: 'ok' });
+  });
+
+  app.use('/api/auth', authRoutes);
+  app.use('/api/borrow-requests', borrowRequestRoutes);
+  app.use('/api/tools', toolRoutes);
+
+  // Error handling must remain after the routes.
+  app.use(notFound);
+  app.use(errorHandler);
+
+  return app;
+}
+
+==> ./models/Tool.ts <==
+import mongoose, { Schema, type Document, type Types } from 'mongoose';
+
+export interface ITool extends Document {
+  name: string;
+  category: string;
+  description: string;
+  condition: string;
+  isAvailable: boolean;
+  owner: Types.ObjectId;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+const toolSchema = new Schema<ITool>(
+  {
+    name: {
+      type: String,
+      required: [true, 'Tool name is required'],
+      trim: true,
+      maxlength: 100,
+    },
+
+    category: {
+      type: String,
+      required: [true, 'Category is required'],
+      trim: true,
+      maxlength: 100,
+    },
+
+    description: {
+      type: String,
+      required: [true, 'Description is required'],
+      trim: true,
+      maxlength: 2000,
+    },
+
+    condition: {
+      type: String,
+      required: [true, 'Condition is required'],
+      trim: true,
+      maxlength: 100,
+    },
+
+    isAvailable: {
+      type: Boolean,
+      required: true,
+      default: true,
+    },
+
+    owner: {
+      type: Schema.Types.ObjectId,
+      ref: 'User',
+      required: [true, 'Owner is required'],
+      immutable: true,
+    },
+  },
+  {
+    timestamps: true,
+  }
+);
+
+const Tool = mongoose.model<ITool>('Tool', toolSchema);
+
+export default Tool;
+==> ./models/BorrowRequest.ts <==
+
+import mongoose, { Schema, type Document, type Types } from 'mongoose';
+
+// Defines the structure of a borrow request
+export interface IBorrowRequest extends Document {
+  borrower: Types.ObjectId;
+  tool: Types.ObjectId;
+  startDate: Date;
+  endDate: Date;
+  status: 'pending' | 'approved' | 'rejected' | 'cancelled';
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+// Defines the MongoDB schema
+const borrowRequestSchema = new Schema<IBorrowRequest>(
+  {
+    borrower: {
+      type: Schema.Types.ObjectId,
+      ref: 'User',
+      required: true,
+    },
+
+    tool: {
+      type: Schema.Types.ObjectId,
+      ref: 'Tool',
+      required: true,
+    },
+
+    startDate: {
+      type: Date,
+      required: true,
+    },
+
+    endDate: {
+      type: Date,
+      required: true,
+    },
+
+    status: {
+      type: String,
+      enum: ['pending', 'approved', 'rejected', 'cancelled'],
+      default: 'pending',
+    },
+  },
+  {
+    timestamps: true,
+  }
+);
+
+// Validate that the end date is later than the start date
+borrowRequestSchema.pre('validate', function (next) {
+  if (this.startDate && this.endDate && this.endDate <= this.startDate) {
+    this.invalidate('endDate', 'End date must be later than start date');
+  }
+
+  next();
+});
+
+// Create the Mongoose model
+const BorrowRequest = mongoose.model<IBorrowRequest>(
+  'BorrowRequest',
+  borrowRequestSchema
+);
+
+export default BorrowRequest;
+
+==> ./models/User.ts <==
+import mongoose, { Schema, Document, Model } from 'mongoose';
+import bcrypt from 'bcryptjs';
+
+export interface UserDocument extends Document {
+  name: string;
+  email: string;
+  password: string;
+  createdAt: Date;
+  updatedAt: Date;
+  comparePassword(candidate: string): Promise<boolean>;
+}
+
+const userSchema = new Schema<UserDocument>(
+  {
+    name: {
+      type: String,
+      required: [true, 'Name is required'],
+      trim: true,
+    },
+    email: {
+      type: String,
+      required: [true, 'Email is required'],
+      unique: true,
+      lowercase: true,
+      trim: true,
+      match: [/^\S+@\S+\.\S+$/, 'Please provide a valid email'],
+    },
+    password: {
+      type: String,
+      required: [true, 'Password is required'],
+      minlength: [6, 'Password must be at least 6 characters'],
+      select: false,
+    },
+  },
+  { timestamps: true }
+);
+
+userSchema.pre('save', async function hashPassword(next) {
+  if (!this.isModified('password')) return next();
+  const salt = await bcrypt.genSalt(10);
+  this.password = await bcrypt.hash(this.password, salt);
+  next();
+});
+
+userSchema.methods.comparePassword = function comparePassword(candidate: string): Promise<boolean> {
+  return bcrypt.compare(candidate, this.password);
+};
+
+userSchema.methods.toJSON = function toJSON() {
+  const obj = this.toObject();
+  delete obj.password;
+  return obj;
+};
+
+const User: Model<UserDocument> = mongoose.model<UserDocument>('User', userSchema);
+export default User;
+
+==> ./package.json <==
+{
+  "name": "COMP229 Project",
+  "version": "2.0.0",
+  "description": "COMP229 Project - Group 1",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+     "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "swagger-jsdoc": "^6.3.0"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.14.11",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  }
+}
+
+==> ./tsconfig.json <==
+{
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist",
+    "rootDir": "./",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "declaration": false,
+    "sourceMap": true,
+    "types": ["node", "jest"]
+  },
+  "include": ["server.ts", "app.ts", "config/**/*.ts", "controllers/**/*.ts", "middleware/**/*.ts", "models/**/*.ts", "routes/**/*.ts", "types/**/*.ts"],
+  "exclude": ["node_modules", "dist", "coverage", "__tests__"]
+}
+
+==> ./controllers/toolController.ts <==
+import type { Request, Response, NextFunction } from 'express';
+import mongoose from 'mongoose';
+import Tool from '../models/Tool.ts';
+
+// CREATE: Add a tool owned by the authenticated user.
+export async function createTool(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const body = req.body;
+
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      res.status(400).json({ error: 'A JSON object is required' });
+      return;
+    }
+
+    const allowedFields = [
+      'name',
+      'category',
+      'description',
+      'condition',
+      'isAvailable',
+    ];
+
+    if (Object.keys(body).some((field) => !allowedFields.includes(field))) {
+      res.status(400).json({ error: 'Unsupported tool field' });
+      return;
+    }
+
+    const requiredFields = [
+      'name',
+      'category',
+      'description',
+      'condition',
+    ];
+
+    for (const field of requiredFields) {
+      if (typeof body[field] !== 'string' || !body[field].trim()) {
+        res.status(400).json({
+          error: `${field} must be a non-empty string`,
+        });
+        return;
+      }
+    }
+
+    if (
+      body.isAvailable !== undefined &&
+      typeof body.isAvailable !== 'boolean'
+    ) {
+      res.status(400).json({
+        error: 'isAvailable must be a boolean',
+      });
+      return;
+    }
+
+    const tool = await Tool.create({
+      name: body.name,
+      category: body.category,
+      description: body.description,
+      condition: body.condition,
+      isAvailable: body.isAvailable ?? true,
+      owner: req.userId,
+    });
+
+    res.status(201).json(tool);
+  } catch (error) {
+    if (error instanceof mongoose.Error.ValidationError) {
+      res.status(400).json({ error: error.message });
+      return;
+    }
+
+    next(error);
+  }
+}
+
+// READ: List tools, optionally filtered by availability.
+export async function getTools(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    const availability = req.query.isAvailable;
+
+    if (
+      availability !== undefined &&
+      availability !== 'true' &&
+      availability !== 'false'
+    ) {
+      res.status(400).json({
+        error: 'isAvailable query parameter must be true or false',
+      });
+      return;
+    }
+
+    const filter =
+      availability === undefined
+        ? {}
+        : { isAvailable: availability === 'true' };
+
+    const tools = await Tool.find(filter).sort({ createdAt: -1 });
+
+    res.status(200).json(tools);
+  } catch (error) {
+    next(error);
+  }
+}
+
+// READ: Get one tool.
+export async function getToolById(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    const { id } = req.params;
+
+    if (!mongoose.isObjectIdOrHexString(id)) {
+      res.status(400).json({ error: 'Invalid tool ID' });
+      return;
+    }
+
+    const tool = await Tool.findById(id);
+
+    if (!tool) {
+      res.status(404).json({ error: 'Tool not found' });
+      return;
+    }
+
+    res.status(200).json(tool);
+  } catch (error) {
+    next(error);
+  }
+}
+
+// UPDATE: Only the owner can edit a tool.
+export async function updateTool(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const { id } = req.params;
+
+    if (!mongoose.isObjectIdOrHexString(id)) {
+      res.status(400).json({ error: 'Invalid tool ID' });
+      return;
+    }
+
+    const body = req.body;
+
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      res.status(400).json({ error: 'A JSON object is required' });
+      return;
+    }
+
+    const allowedFields = [
+      'name',
+      'category',
+      'description',
+      'condition',
+      'isAvailable',
+    ];
+
+    const submittedFields = Object.keys(body);
+
+    if (
+      submittedFields.length === 0 ||
+      submittedFields.some((field) => !allowedFields.includes(field))
+    ) {
+      res.status(400).json({
+        error: 'Provide at least one supported tool field',
+      });
+      return;
+    }
+
+    for (const field of ['name', 'category', 'description', 'condition']) {
+      if (
+        Object.prototype.hasOwnProperty.call(body, field) &&
+        (typeof body[field] !== 'string' || !body[field].trim())
+      ) {
+        res.status(400).json({
+          error: `${field} must be a non-empty string`,
+        });
+        return;
+      }
+    }
+
+    if (
+      Object.prototype.hasOwnProperty.call(body, 'isAvailable') &&
+      typeof body.isAvailable !== 'boolean'
+    ) {
+      res.status(400).json({
+        error: 'isAvailable must be a boolean',
+      });
+      return;
+    }
+
+    const tool = await Tool.findById(id);
+
+    if (!tool) {
+      res.status(404).json({ error: 'Tool not found' });
+      return;
+    }
+
+    if (!tool.owner.equals(req.userId)) {
+      res.status(403).json({
+        error: 'You can only update your own tools',
+      });
+      return;
+    }
+
+    if (body.name !== undefined) tool.name = body.name;
+    if (body.category !== undefined) tool.category = body.category;
+    if (body.description !== undefined) tool.description = body.description;
+    if (body.condition !== undefined) tool.condition = body.condition;
+    if (body.isAvailable !== undefined) {
+      tool.isAvailable = body.isAvailable;
+    }
+
+    await tool.save();
+
+    res.status(200).json(tool);
+  } catch (error) {
+    if (error instanceof mongoose.Error.ValidationError) {
+      res.status(400).json({ error: error.message });
+      return;
+    }
+
+    next(error);
+  }
+}
+
+// DELETE: Only the owner can remove a tool.
+export async function deleteTool(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const { id } = req.params;
+
+    if (!mongoose.isObjectIdOrHexString(id)) {
+      res.status(400).json({ error: 'Invalid tool ID' });
+      return;
+    }
+
+    const tool = await Tool.findById(id);
+
+    if (!tool) {
+      res.status(404).json({ error: 'Tool not found' });
+      return;
+    }
+
+    if (!tool.owner.equals(req.userId)) {
+      res.status(403).json({
+        error: 'You can only delete your own tools',
+      });
+      return;
+    }
+
+    await tool.deleteOne();
+
+    res.status(200).json({
+      message: 'Tool deleted successfully',
+    });
+  } catch (error) {
+    next(error);
+  }
+}
+==> ./controllers/borrowRequestController.ts <==
+
+import type { Request, Response, NextFunction } from 'express';
+import mongoose from 'mongoose';
+import BorrowRequest from '../models/BorrowRequest.ts';
+import Tool from '../models/Tool.ts';
+
+// CREATE: Submit a new borrow request
+export async function createBorrowRequest(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const { tool, startDate, endDate } = req.body ?? {};
+
+    // Check required fields
+    if (!tool || !startDate || !endDate) {
+      res.status(400).json({
+        error: 'Tool, start date, and end date are required',
+      });
+      return;
+    }
+
+    // Validate Tool ObjectId
+    if (!mongoose.isObjectIdOrHexString(tool)) {
+      res.status(400).json({ error: 'Invalid tool ID' });
+      return;
+    }
+
+    // Check whether the tool actually exists
+    const existingTool = await Tool.findById(tool);
+
+    if (!existingTool) {
+      res.status(404).json({ error: 'Tool not found' });
+      return;
+    }
+
+    // Only available tools can be requested
+    if (!existingTool.isAvailable) {
+      res.status(409).json({
+        error: 'Tool is currently unavailable',
+      });
+      return;
+    }
+
+    // Prevent users from borrowing their own equipment
+    if (existingTool.owner.toString() === req.userId.toString()) {
+      res.status(400).json({
+        error: 'You cannot borrow your own tool',
+      });
+      return;
+    }
+
+    // Validate borrowing dates
+    const start = new Date(startDate);
+    const end = new Date(endDate);
+
+    if (
+      !Number.isFinite(start.getTime()) ||
+      !Number.isFinite(end.getTime()) ||
+      end <= start
+    ) {
+      res.status(400).json({ error: 'Invalid borrowing dates' });
+      return;
+    }
+
+    // Save the borrowing request in MongoDB
+    const borrowRequest = await BorrowRequest.create({
+      borrower: req.userId,
+      tool: existingTool._id,
+      startDate: start,
+      endDate: end,
+    });
+
+    res.status(201).json(borrowRequest);
+  } catch (error) {
+    if (error instanceof mongoose.Error.ValidationError) {
+      res.status(400).json({ error: error.message });
+      return;
+    }
+
+    next(error);
+  }
+}
+
+// READ: View your own borrow requests
+export async function getMyBorrowRequests(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const requests = await BorrowRequest.find({
+      borrower: req.userId,
+    }).sort({ createdAt: -1 });
+
+    res.status(200).json(requests);
+  } catch (error) {
+    next(error);
+  }
+}
+
+// READ: View one borrow request
+export async function getBorrowRequestById(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const { id } = req.params;
+
+    if (!mongoose.isObjectIdOrHexString(id)) {
+      res.status(400).json({ error: 'Invalid request ID' });
+      return;
+    }
+
+    // Users can only view their own requests
+    const request = await BorrowRequest.findOne({
+      _id: id,
+      borrower: req.userId,
+    });
+
+    if (!request) {
+      res.status(404).json({
+        error: 'Borrow request not found',
+      });
+      return;
+    }
+
+    res.status(200).json(request);
+  } catch (error) {
+    next(error);
+  }
+}
+
+// UPDATE: Change the dates of a pending borrow request
+export async function updateBorrowRequest(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const { id } = req.params;
+
+    if (!mongoose.isObjectIdOrHexString(id)) {
+      res.status(400).json({ error: 'Invalid request ID' });
+      return;
+    }
+
+    // Find only a request owned by this borrower
+    const request = await BorrowRequest.findOne({
+      _id: id,
+      borrower: req.userId,
+    });
+
+    if (!request) {
+      res.status(404).json({
+        error: 'Borrow request not found',
+      });
+      return;
+    }
+
+    if (request.status !== 'pending') {
+      res.status(400).json({
+        error: 'Only pending requests can be updated',
+      });
+      return;
+    }
+
+    const body = req.body;
+
+    if (!body || typeof body !== 'object' || Array.isArray(body)) {
+      res.status(400).json({
+        error: 'A JSON object is required',
+      });
+      return;
+    }
+
+    const allowedFields = ['startDate', 'endDate'];
+    const submittedFields = Object.keys(body);
+
+    if (
+      submittedFields.length === 0 ||
+      submittedFields.some((field) => !allowedFields.includes(field))
+    ) {
+      res.status(400).json({
+        error: 'Only startDate and endDate can be updated',
+      });
+      return;
+    }
+
+    // Update dates if provided
+    if (body.startDate !== undefined) {
+      request.startDate = new Date(body.startDate);
+    }
+
+    if (body.endDate !== undefined) {
+      request.endDate = new Date(body.endDate);
+    }
+
+    // Mongoose runs the date validation in the model
+    await request.save();
+
+    res.status(200).json(request);
+  } catch (error) {
+    if (error instanceof mongoose.Error.ValidationError) {
+      res.status(400).json({ error: error.message });
+      return;
+    }
+
+    next(error);
+  }
+}
+
+// DELETE: Cancel your own pending borrow request
+export async function deleteBorrowRequest(
+  req: Request,
+  res: Response,
+  next: NextFunction
+): Promise<void> {
+  try {
+    if (!req.userId) {
+      res.status(401).json({ error: 'Authentication required' });
+      return;
+    }
+
+    const { id } = req.params;
+
+    if (!mongoose.isObjectIdOrHexString(id)) {
+      res.status(400).json({ error: 'Invalid request ID' });
+      return;
+    }
+
+    // Users can only cancel their own requests
+    const request = await BorrowRequest.findOne({
+      _id: id,
+      borrower: req.userId,
+    });
+
+    if (!request) {
+      res.status(404).json({
+        error: 'Borrow request not found',
+      });
+      return;
+    }
+
+    if (request.status !== 'pending') {
+      res.status(400).json({
+        error: 'Only pending requests can be cancelled',
+      });
+      return;
+    }
+
+    await request.deleteOne();
+
+    res.status(200).json({
+      message: 'Borrow request cancelled successfully',
+    });
+  } catch (error) {
+    next(error);
+  }
+}
+
+==> ./controllers/authController.ts <==
+import type { Request, Response, NextFunction } from 'express';
+import jwt, { type SignOptions } from 'jsonwebtoken';
+import User, { type UserDocument } from '../models/User.ts';
+
+function signToken(user: UserDocument): string {
+  const options: SignOptions = {
+    expiresIn: (process.env.JWT_EXPIRES_IN || '1d') as SignOptions['expiresIn'],
+  };
+  return jwt.sign(
+    { sub: user._id.toString(), email: user.email },
+    process.env.JWT_SECRET as string,
+    options
+  );
+}
+
+export const signup = async (req: Request, res: Response, next: NextFunction): Promise<Response | void> => {
+  try {
+    const { name, email, password } = req.body || {};
+    if (!name || !email || !password) {
+      return res.status(400).json({ error: 'name, email and password are required' });
+    }
+
+    const existing = await User.findOne({ email: email.toLowerCase() });
+    if (existing) {
+      return res.status(409).json({ error: 'Email is already registered' });
+    }
+
+    const user = await User.create({ name, email, password });
+    const token = signToken(user);
+
+    return res.status(201).json({ token, user });
+  } catch (err) {
+    const error = err as Error;
+    if (error.name === 'ValidationError') {
+      return res.status(400).json({ error: error.message });
+    }
+    next(err);
+  }
+};
+
+export const signin = async (req: Request, res: Response, next: NextFunction): Promise<Response | void> => {
+  try {
+    const { email, password } = req.body || {};
+    if (!email || !password) {
+      return res.status(400).json({ error: 'email and password are required' });
+    }
+
+    const user = await User.findOne({ email: email.toLowerCase() }).select('+password');
+    if (!user) {
+      return res.status(401).json({ error: 'Invalid email or password' });
+    }
+
+    const match = await user.comparePassword(password);
+    if (!match) {
+      return res.status(401).json({ error: 'Invalid email or password' });
+    }
+
+    const token = signToken(user);
+    return res.status(200).json({ token, user });
+  } catch (err) {
+    next(err);
+  }
+};
+
+export const me = async (req: Request, res: Response): Promise<Response> => {
+  return res.status(200).json({ user: req.user });
+};
+
+==> ./server.ts <==
+import 'dotenv/config';
+import type { Server } from 'node:http';
+import mongoose from 'mongoose';
+import { createApp } from './app.ts';
+import connectDB from './config/db.ts';
+import { loadEnv } from './config/env.ts';
+
+const SHUTDOWN_TIMEOUT_MS = 10_000;
+
+async function start(): Promise<void> {
+  const env = loadEnv();
+
+  await connectDB();
+
+  const app = createApp();
+  const server = app.listen(env.PORT, () => {
+    console.log(`[server] Listening on http://localhost:${env.PORT} (${env.NODE_ENV})`);
+  });
+
+  registerShutdownHandlers(server);
+}
+
+function registerShutdownHandlers(server: Server): void {
+  let shuttingDown = false;
+
+  const shutdown = async (signal: string): Promise<void> => {
+    if (shuttingDown) return;
+    shuttingDown = true;
+    console.log(`[server] ${signal} received, shutting down gracefully`);
+
+    const forceExit = setTimeout(() => {
+      console.error('[server] Forced shutdown after timeout');
+      process.exit(1);
+    }, SHUTDOWN_TIMEOUT_MS);
+    forceExit.unref();
+
+    try {
+      await new Promise<void>((resolve, reject) => {
+        server.close((err) => (err ? reject(err) : resolve()));
+      });
+      await mongoose.disconnect();
+      console.log('[server] Shutdown complete');
+      process.exit(0);
+    } catch (err) {
+      console.error('[server] Error during shutdown:', err);
+      process.exit(1);
+    }
+  };
+
+  process.on('SIGTERM', () => void shutdown('SIGTERM'));
+  process.on('SIGINT', () => void shutdown('SIGINT'));
+
+  process.on('unhandledRejection', (reason) => {
+    console.error('[server] Unhandled promise rejection:', reason);
+  });
+  process.on('uncaughtException', (err) => {
+    console.error('[server] Uncaught exception:', err);
+    void shutdown('uncaughtException');
+  });
+}
+
+start().catch((err: Error) => {
+  console.error('[server] Failed to start:', err.message);
+  process.exit(1);
+});
+
+==> ./client/vite.config.js <==
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+});
+==> ./client/package.json <==
+{
+  "name": "client",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently 'vite' \"nodemon ../server.ts\"",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "predeploy": "npm run build"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "eslint": "^10.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.7",
+    "globals": "^17.13.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.6"
+  }
+}
+
+==> ./client/eslint.config.js <==
+import js from '@eslint/js'
+import globals from 'globals'
+import reactHooks from 'eslint-plugin-react-hooks'
+import reactRefresh from 'eslint-plugin-react-refresh'
+import { defineConfig, globalIgnores } from 'eslint/config'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{js,jsx}'],
+    extends: [
+      js.configs.recommended,
+      reactHooks.configs.flat.recommended,
+      reactRefresh.configs.vite,
+    ],
+    languageOptions: {
+      globals: globals.browser,
+      parserOptions: { ecmaFeatures: { jsx: true } },
+    },
+  },
+])
+
+==> ./client/src/components/ToolCard.jsx <==
+import { useState } from 'react';
+
+function getCurrentUser() {
+  try {
+    const token = localStorage.getItem('token');
+    if (!token) return null;
+    const payload = JSON.parse(atob(token.split('.')[1]));
+    return {
+      id: payload.sub || payload.id || payload._id || payload.userId,
+      name: payload.name || payload.fullName || null,
+    };
+  } catch {
+    return null;
+  }
+}
+
+export default function ToolCard({ tool, onBorrowClick, onUpdateTool, onDeleteTool }) {
+  const [isEditing, setIsEditing] = useState(false);
+  const [editData, setEditData] = useState({
+    name: tool.name,
+    category: tool.category,
+    condition: tool.condition || 'Good',
+    description: tool.description,
+  });
+
+  const currentUser = getCurrentUser();
+  const ownerId = typeof tool.owner === 'object' ? tool.owner?._id : tool.owner;
+  const isOwner = Boolean(currentUser?.id && ownerId && String(currentUser.id) === String(ownerId));
+
+  const ownerName =
+    (typeof tool.owner === 'object' ? tool.owner?.name || tool.owner?.fullName : null) ||
+    tool.ownerName;
+
+  const ownerLabel = isOwner
+    ? currentUser?.name
+      ? `${currentUser.name} (You)`
+      : 'You'
+    : ownerName
+      ? `${ownerName} (Neighbor)`
+      : 'Neighbor';
+
+  const isAvailable = tool.isAvailable !== false;
+
+  const handleSave = (e) => {
+    e.preventDefault();
+    onUpdateTool(tool._id, editData);
+    setIsEditing(false);
+  };
+
+  if (isEditing) {
+    return (
+      <form
+        onSubmit={handleSave}
+        className="flex flex-col justify-between border border-zinc-900 bg-white p-5 rounded-lg space-y-3"
+      >
+        <input
+          type="text"
+          required
+          value={editData.name}
+          onChange={(e) => setEditData({ ...editData, name: e.target.value })}
+          className="w-full px-2.5 py-1.5 text-sm font-semibold border border-zinc-300 rounded"
+        />
+        <div className="grid grid-cols-2 gap-2">
+          <select
+            value={editData.category}
+            onChange={(e) => setEditData({ ...editData, category: e.target.value })}
+            className="w-full px-2 py-1.5 text-xs border border-zinc-300 rounded bg-white"
+          >
+            <option value="Power Tools">Power Tools</option>
+            <option value="Hand Tools">Hand Tools</option>
+            <option value="Lawn & Garden">Lawn & Garden</option>
+            <option value="Ladders & Scaffolding">Ladders & Scaffolding</option>
+            <option value="Automotive">Automotive</option>
+          </select>
+          <select
+            value={editData.condition}
+            onChange={(e) => setEditData({ ...editData, condition: e.target.value })}
+            className="w-full px-2 py-1.5 text-xs border border-zinc-300 rounded bg-white"
+          >
+            <option value="Like New">Like New</option>
+            <option value="Good">Good</option>
+            <option value="Fair">Fair</option>
+          </select>
+        </div>
+        <textarea
+          rows="2"
+          required
+          value={editData.description}
+          onChange={(e) => setEditData({ ...editData, description: e.target.value })}
+          className="w-full px-2.5 py-1.5 text-xs border border-zinc-300 rounded"
+        />
+        <div className="flex justify-end gap-2 pt-2">
+          <button
+            type="button"
+            onClick={() => setIsEditing(false)}
+            className="px-2.5 py-1 text-xs text-zinc-500 hover:text-zinc-900 cursor-pointer"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            className="px-3 py-1 text-xs font-medium bg-zinc-900 text-white rounded cursor-pointer"
+          >
+            Save
+          </button>
+        </div>
+      </form>
+    );
+  }
+
+  return (
+    <div className="flex flex-col justify-between border border-zinc-200 bg-white p-5 rounded-lg transition hover:border-zinc-400">
+      <div>
+        <div className="flex items-start justify-between gap-2">
+          <span className="text-xs font-medium uppercase tracking-wider text-zinc-400">
+            {tool.category} · {tool.condition || 'Good'}
+          </span>
+          <span
+            className={`px-2.5 py-0.5 text-xs font-medium rounded-full ${
+              isAvailable
+                ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                : 'bg-zinc-100 text-zinc-600 border border-zinc-200'
+            }`}
+          >
+            {isAvailable ? 'Available' : 'Checked Out'}
+          </span>
+        </div>
+
+        <h3 className="mt-2 text-lg font-semibold text-zinc-900">{tool.name}</h3>
+        <p className="mt-1 text-sm text-zinc-500 line-clamp-2">{tool.description}</p>
+      </div>
+
+      <div className="mt-6 pt-4 border-t border-zinc-100 space-y-3">
+        <div className="flex items-center justify-between">
+          <span className="text-xs text-zinc-500">Owner: {ownerLabel}</span>
+          <button
+            disabled={!isAvailable || isOwner}
+            onClick={() => onBorrowClick(tool)}
+            className={`px-3.5 py-1.5 text-sm font-medium rounded-md transition ${
+              isOwner
+                ? 'bg-zinc-100 text-zinc-500 cursor-default'
+                : isAvailable
+                  ? 'bg-zinc-900 text-white hover:bg-zinc-800 cursor-pointer'
+                  : 'bg-zinc-100 text-zinc-400 cursor-not-allowed'
+            }`}
+          >
+            {isOwner ? 'Your Listing' : isAvailable ? 'Request Tool' : 'Unavailable'}
+          </button>
+        </div>
+
+        {isOwner && (
+          <div className="flex items-center justify-end gap-3 pt-2 border-t border-zinc-50 text-xs">
+            <button
+              onClick={() => setIsEditing(true)}
+              className="text-zinc-500 hover:text-zinc-900 cursor-pointer"
+            >
+              Edit
+            </button>
+            <button
+              onClick={() => onDeleteTool(tool._id)}
+              className="text-red-500 hover:text-red-700 cursor-pointer"
+            >
+              Delete
+            </button>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+==> ./client/src/components/Navbar.jsx <==
+import { Link, useNavigate } from 'react-router-dom';
+
+export default function Navbar({ onOpenAddModal }) {
+  const navigate = useNavigate();
+  const isAuthenticated = Boolean(localStorage.getItem('token'));
+
+  const handleLogout = () => {
+    localStorage.removeItem('token');
+    navigate('/login');
+  };
+
+  return (
+    <nav className="border-b border-zinc-200 bg-white">
+      <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+        <Link to="/" className="text-lg font-bold tracking-tight text-zinc-900">
+          ToolShare<span className="text-zinc-400 font-normal">.local</span>
+        </Link>
+
+        <div className="flex items-center gap-4">
+          {isAuthenticated ? (
+            <>
+              <button
+                onClick={onOpenAddModal}
+                className="px-3.5 py-1.5 text-sm font-medium bg-zinc-900 text-white rounded-md hover:bg-zinc-800 transition cursor-pointer"
+              >
+                + List a Tool
+              </button>
+              <button
+                onClick={handleLogout}
+                className="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition cursor-pointer"
+              >
+                Log Out
+              </button>
+            </>
+          ) : (
+            <Link
+              to="/login"
+              className="px-3.5 py-1.5 text-sm font-medium border border-zinc-300 text-zinc-900 rounded-md hover:border-zinc-900 transition"
+            >
+              Sign In
+            </Link>
+          )}
+        </div>
+      </div>
+    </nav>
+  );
+}
+==> ./client/src/components/AddToolModal.jsx <==
+import { useState } from 'react';
+import api from '../api/axiosClient';
+
+export default function AddToolModal({ isOpen, onClose, onToolAdded }) {
+  const [formData, setFormData] = useState({
+    name: '',
+    category: 'Power Tools',
+    condition: 'Good',
+    description: '',
+  });
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+
+  if (!isOpen) return null;
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setSubmitting(true);
+    setError('');
+
+    try {
+      const res = await api.post('/tools', formData);
+      const created = res.data.tool || res.data;
+      onToolAdded(created);
+      setFormData({ name: '', category: 'Power Tools', condition: 'Good', description: '' });
+      onClose();
+    } catch (err) {
+      setError(err.response?.data?.message || 'Failed to add tool. Make sure you are signed in.');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-900/40 px-4">
+      <div className="w-full max-w-md bg-white border border-zinc-200 rounded-lg p-6 shadow-lg">
+        <div className="flex items-center justify-between pb-4 border-b border-zinc-100">
+          <h2 className="text-lg font-semibold text-zinc-900">List a Tool</h2>
+          <button
+            onClick={onClose}
+            className="text-zinc-400 hover:text-zinc-900 text-sm cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+
+        {error && (
+          <div className="mt-4 p-2.5 text-xs bg-red-50 text-red-700 border border-red-200 rounded-md">
+            {error}
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} className="mt-4 space-y-4">
+          <div>
+            <label className="block text-xs font-medium text-zinc-700 mb-1">Tool Name</label>
+            <input
+              type="text"
+              required
+              placeholder="e.g., DeWalt 20V Cordless Drill"
+              value={formData.name}
+              onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+              className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+            />
+          </div>
+
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="block text-xs font-medium text-zinc-700 mb-1">Category</label>
+              <select
+                value={formData.category}
+                onChange={(e) => setFormData({ ...formData, category: e.target.value })}
+                className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md bg-white focus:outline-none focus:border-zinc-900"
+              >
+                <option value="Power Tools">Power Tools</option>
+                <option value="Hand Tools">Hand Tools</option>
+                <option value="Lawn & Garden">Lawn & Garden</option>
+                <option value="Ladders & Scaffolding">Ladders & Scaffolding</option>
+                <option value="Automotive">Automotive</option>
+              </select>
+            </div>
+
+            <div>
+              <label className="block text-xs font-medium text-zinc-700 mb-1">Condition</label>
+              <select
+                value={formData.condition}
+                onChange={(e) => setFormData({ ...formData, condition: e.target.value })}
+                className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md bg-white focus:outline-none focus:border-zinc-900"
+              >
+                <option value="Like New">Like New</option>
+                <option value="Good">Good</option>
+                <option value="Fair">Fair</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label className="block text-xs font-medium text-zinc-700 mb-1">Description</label>
+            <textarea
+              rows="3"
+              required
+              placeholder="Includes two batteries and charger. Pick up on weekends."
+              value={formData.description}
+              onChange={(e) => setFormData({ ...formData, description: e.target.value })}
+              className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+            />
+          </div>
+
+          <div className="pt-2 flex justify-end gap-2">
+            <button
+              type="button"
+              onClick={onClose}
+              className="px-4 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-900 cursor-pointer"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              disabled={submitting}
+              className="px-4 py-2 text-sm font-medium bg-zinc-900 text-white rounded-md hover:bg-zinc-800 transition cursor-pointer disabled:opacity-50"
+            >
+              {submitting ? 'Saving...' : 'Publish Tool'}
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  );
+}
+==> ./client/src/main.jsx <==
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+==> ./client/src/App.jsx <==
+import { useState } from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import AddToolModal from './components/AddToolModal';
+import Catalog from './pages/Catalog';
+import Login from './pages/Login';
+
+export default function App() {
+  const [isAddModalOpen, setIsAddModalOpen] = useState(false);
+  const [latestTool, setLatestTool] = useState(null);
+
+  return (
+    <BrowserRouter>
+      <div className="min-h-screen bg-zinc-50 text-zinc-900">
+        <Navbar onOpenAddModal={() => setIsAddModalOpen(true)} />
+
+        <Routes>
+          <Route path="/" element={<Catalog latestTool={latestTool} />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
+
+        <AddToolModal
+          isOpen={isAddModalOpen}
+          onClose={() => setIsAddModalOpen(false)}
+          onToolAdded={(tool) => setLatestTool(tool)}
+        />
+      </div>
+    </BrowserRouter>
+  );
+}
+==> ./client/src/api/axiosClient.js <==
+import axios from 'axios';
+
+const api = axios.create({
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:8080/api',
+  headers: { 'Content-Type': 'application/json' },
+});
+
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem('token');
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+  return config;
+});
+
+export default api;
+==> ./client/src/pages/Catalog.jsx <==
+import { useState, useEffect } from 'react';
+import api from '../api/axiosClient';
+import ToolCard from '../components/ToolCard';
+
+export default function Catalog({ latestTool }) {
+  const [tools, setTools] = useState([]);
+  const [search, setSearch] = useState('');
+  const [loading, setLoading] = useState(true);
+  const [feedback, setFeedback] = useState('');
+
+  // READ tools from MongoDB
+  useEffect(() => {
+    const fetchTools = async () => {
+      try {
+        const res = await api.get('/tools');
+        const list = Array.isArray(res.data) ? res.data : res.data.tools || [];
+        setTools(list);
+      } catch (err) {
+        console.error('Failed to fetch tools:', err);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchTools();
+  }, []);
+
+  // Append newly created tool
+  useEffect(() => {
+    if (latestTool) {
+      setTools((prev) => [latestTool, ...prev]);
+      setFeedback(`Added "${latestTool.name}" to library.`);
+      setTimeout(() => setFeedback(''), 3000);
+    }
+  }, [latestTool]);
+
+  // BORROW request
+ const handleBorrowRequest = async (tool) => {
+    try {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const returnDay = new Date();
+      returnDay.setDate(returnDay.getDate() + 4);
+
+      await api.post('/borrow-requests', {
+        tool: tool._id,
+        startDate: tomorrow.toISOString(),
+        endDate: returnDay.toISOString(),
+      });
+      setFeedback(`Borrow request sent for ${tool.name}!`);
+    } catch (err) {
+      const msg =
+        err.response?.data?.message ||
+        err.response?.data?.error?.message ||
+        (typeof err.response?.data?.error === 'string' ? err.response.data.error : null) ||
+        `Request failed (${err.response?.status || 'Error'})`;
+      setFeedback(msg);
+    }
+    setTimeout(() => setFeedback(''), 4000);
+  };
+
+  // UPDATE tool
+  const handleUpdateTool = async (id, updatedFields) => {
+    try {
+      const res = await api.put(`/tools/${id}`, updatedFields);
+      const updated = res.data.tool || res.data;
+      setTools((prev) => prev.map((t) => (t._id === id ? updated : t)));
+      setFeedback('Tool updated.');
+    } catch (err) {
+      setFeedback(err.response?.data?.message || 'Only the tool owner can edit this item.');
+    }
+    setTimeout(() => setFeedback(''), 3000);
+  };
+
+  // DELETE tool
+  const handleDeleteTool = async (id) => {
+    try {
+      await api.delete(`/tools/${id}`);
+      setTools((prev) => prev.filter((t) => t._id !== id));
+      setFeedback('Tool deleted.');
+    } catch (err) {
+      setFeedback(err.response?.data?.message || 'Only the tool owner can delete this item.');
+    }
+    setTimeout(() => setFeedback(''), 3000);
+  };
+
+  const filteredTools = tools.filter(
+    (t) =>
+      t.name?.toLowerCase().includes(search.toLowerCase()) ||
+      t.category?.toLowerCase().includes(search.toLowerCase())
+  );
+
+  return (
+    <div className="max-w-5xl mx-auto px-4 py-10">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-zinc-200">
+        <div>
+          <h1 className="text-2xl font-bold tracking-tight text-zinc-900">Tool Library</h1>
+          <p className="text-sm text-zinc-500 mt-1">
+            Borrow equipment from neighbors in your community.
+          </p>
+        </div>
+
+        <input
+          type="text"
+          placeholder="Search drills, ladders, saws..."
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          className="w-full sm:w-64 px-3.5 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+        />
+      </div>
+
+      {feedback && (
+        <div className="mt-6 p-3 text-sm bg-zinc-900 text-white rounded-md">{feedback}</div>
+      )}
+
+      {loading ? (
+        <p className="mt-12 text-sm text-zinc-400">Loading inventory...</p>
+      ) : filteredTools.length === 0 ? (
+        <p className="mt-12 text-sm text-zinc-500">
+          No tools in the library yet. Sign in and click "+ List a Tool" to add the first one!
+        </p>
+      ) : (
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filteredTools.map((tool) => (
+            <ToolCard
+              key={tool._id}
+              tool={tool}
+              onBorrowClick={handleBorrowRequest}
+              onUpdateTool={handleUpdateTool}
+              onDeleteTool={handleDeleteTool}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+==> ./client/src/pages/Login.jsx <==
+import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import api from '../api/axiosClient';
+
+export default function Login() {
+  const [isRegister, setIsRegister] = useState(false);
+  const [formData, setFormData] = useState({ name: '', email: '', password: '' });
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
+  const navigate = useNavigate();
+
+  const handleChange = (e) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setError('');
+    setLoading(true);
+
+    try {
+      const endpoint = isRegister ? '/auth/signup' : '/auth/signin';
+      const payload = isRegister
+        ? formData
+        : { email: formData.email, password: formData.password };
+      const res = await api.post(endpoint, payload);
+      localStorage.setItem('token', res.data.token);
+      navigate('/');
+    } catch (err) {
+      setError(err.response?.data?.message || 'Backend not connected yet—use Demo Mode below to test UI.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleMockLogin = () => {
+    localStorage.setItem('token', 'mock-demo-token');
+    navigate('/');
+  };
+
+  return (
+    <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center px-4">
+      <div className="w-full max-w-sm border border-zinc-200 bg-white p-8 rounded-lg">
+        <h1 className="text-xl font-bold tracking-tight text-zinc-900">
+          {isRegister ? 'Create an account' : 'Welcome back'}
+        </h1>
+        <p className="text-sm text-zinc-500 mt-1">
+          {isRegister ? 'Join your local tool lending library.' : 'Sign in to borrow or list tools.'}
+        </p>
+
+        {error && (
+          <div className="mt-4 p-3 text-xs bg-red-50 text-red-700 border border-red-200 rounded-md">
+            {error}
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+          {isRegister && (
+            <div>
+              <label className="block text-xs font-medium text-zinc-700 mb-1">Full Name</label>
+              <input
+                type="text"
+                name="name"
+                required
+                value={formData.name}
+                onChange={handleChange}
+                placeholder="Kenneth Villanueva"
+                className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+              />
+            </div>
+          )}
+
+          <div>
+            <label className="block text-xs font-medium text-zinc-700 mb-1">Email</label>
+            <input
+              type="email"
+              name="email"
+              required
+              value={formData.email}
+              onChange={handleChange}
+              placeholder="you@example.com"
+              className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+            />
+          </div>
+
+          <div>
+            <label className="block text-xs font-medium text-zinc-700 mb-1">Password</label>
+            <input
+              type="password"
+              name="password"
+              required
+              value={formData.password}
+              onChange={handleChange}
+              placeholder="••••••••"
+              className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+            />
+          </div>
+
+          <button
+            type="submit"
+            disabled={loading}
+            className="w-full py-2 text-sm font-medium bg-zinc-900 text-white rounded-md hover:bg-zinc-800 transition cursor-pointer disabled:opacity-50"
+          >
+            {loading ? 'Please wait...' : isRegister ? 'Sign Up' : 'Sign In'}
+          </button>
+        </form>
+
+        <button
+          type="button"
+          onClick={handleMockLogin}
+          className="mt-3 w-full py-2 text-xs font-medium border border-zinc-300 text-zinc-700 rounded-md hover:border-zinc-900 transition cursor-pointer"
+        >
+          Preview UI (Mock Sign In)
+        </button>
+
+        <div className="mt-6 pt-4 border-t border-zinc-100 text-center">
+          <button
+            type="button"
+            onClick={() => {
+              setIsRegister(!isRegister);
+              setError('');
+            }}
+            className="text-xs text-zinc-500 hover:text-zinc-900 transition cursor-pointer"
+          >
+            {isRegister ? 'Already have an account? Sign in' : "Don't have an account? Sign up"}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+==> ./routes/borrowRequestRoutes.ts <==
+
+import { Router } from 'express';
+import requireAuth from '../middleware/auth.ts';
+
+import {
+  createBorrowRequest,
+  getMyBorrowRequests,
+  getBorrowRequestById,
+  updateBorrowRequest,
+  deleteBorrowRequest,
+} from '../controllers/borrowRequestController.ts';
+
+const router = Router();
+
+// Require authentication for every borrow-request endpoint
+router.use(requireAuth);
+
+router.post('/', createBorrowRequest);
+router.get('/mine', getMyBorrowRequests);
+router.get('/:id', getBorrowRequestById);
+router.patch('/:id', updateBorrowRequest);
+router.delete('/:id', deleteBorrowRequest);
+
+export default router;
+
+==> ./routes/toolRoutes.ts <==
+import { Router } from 'express';
+import requireAuth from '../middleware/auth.ts';
+
+import {
+  createTool,
+  getTools,
+  getToolById,
+  updateTool,
+  deleteTool,
+} from '../controllers/toolController.ts';
+
+const router = Router();
+
+// Public read endpoints
+router.get('/', getTools);
+router.get('/:id', getToolById);
+
+// Authenticated write endpoints
+router.post('/', requireAuth, createTool);
+router.put('/:id', requireAuth, updateTool);
+router.delete('/:id', requireAuth, deleteTool);
+
+export default router;
+==> ./routes/authRoutes.ts <==
+import { Router } from 'express';
+import requireAuth from '../middleware/auth.ts';
+import { signup, signin, me } from '../controllers/authController.ts';
+
+const router = Router();
+
+/**
+ * @openapi
+ * /api/auth/signup:
+ *   post:
+ *     tags: [Auth]
+ *     summary: Register a new user
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             $ref: '#/components/schemas/SignupRequest'
+ *     responses:
+ *       201:
+ *         description: User created
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/AuthResponse'
+ *       400:
+ *         description: Missing or invalid fields
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/Error'
+ *       409:
+ *         description: Email already registered
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/Error'
+ */
+router.post('/signup', signup);
+
+/**
+ * @openapi
+ * /api/auth/signin:
+ *   post:
+ *     tags: [Auth]
+ *     summary: Sign in and receive a JWT
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             $ref: '#/components/schemas/SigninRequest'
+ *     responses:
+ *       200:
+ *         description: Authenticated
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/AuthResponse'
+ *       400:
+ *         description: Missing fields
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/Error'
+ *       401:
+ *         description: Invalid credentials
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/Error'
+ */
+router.post('/signin', signin);
+
+/**
+ * @openapi
+ * /api/auth/me:
+ *   get:
+ *     tags: [Auth]
+ *     summary: Get the currently authenticated user
+ *     security:
+ *       - bearerAuth: []
+ *     responses:
+ *       200:
+ *         description: Current user
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 user:
+ *                   $ref: '#/components/schemas/User'
+ *       401:
+ *         description: Missing or invalid token
+ *         content:
+ *           application/json:
+ *             schema:
+ *               $ref: '#/components/schemas/Error'
+ */
+router.get('/me', requireAuth, me);
+
+export default router;
