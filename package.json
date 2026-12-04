@@ -3,11 +3,11 @@
   "version": "2.0.0",
   "description": "COMP229 Project - Group 1",
   "type": "module",
-  "main": "server.ts",
+  "main": "server/server.ts",
   "scripts": {
     "dev": "npm --prefix client run dev",
     "build": "npm --prefix client run build",
-    "start": "node server.ts",
+    "start": "node server/server.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
     "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"

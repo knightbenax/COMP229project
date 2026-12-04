@@ -16,6 +16,6 @@
     "sourceMap": true,
     "types": ["node", "jest"]
   },
-  "include": ["server.ts", "app.ts", "config/**/*.ts", "controllers/**/*.ts", "middleware/**/*.ts", "models/**/*.ts", "routes/**/*.ts", "types/**/*.ts"],
+  "include": ["server/**/*.ts"],
   "exclude": ["node_modules", "dist", "coverage", "__tests__"]
 }
