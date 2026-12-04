@@ -1,12 +1,13 @@
 import { config } from 'dotenv';
 import type { Server } from 'node:http';
+import { fileURLToPath } from 'node:url';
 import mongoose from 'mongoose';
 import { createApp } from './server/app.ts';
 import connectDB from './config/db.ts';
 import { loadEnv } from './config/env.ts';
 
-// Resolve .env from the project root (the expected working directory for npm scripts).
-config();
+// Resolve .env beside this entry point; the client dev script runs from client/.
+config({ path: fileURLToPath(new URL('./.env', import.meta.url)) });
 
 const SHUTDOWN_TIMEOUT_MS = 10_000;
 
