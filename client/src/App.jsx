@@ -9,22 +9,34 @@ export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [latestTool, setLatestTool] = useState(null);
 
-  return (
-    <BrowserRouter>
-      <div className="min-h-screen bg-zinc-50 text-zinc-900">
-        <Navbar onOpenAddModal={() => setIsAddModalOpen(true)} />
+ return (
+    <AuthProvider>
+      <BrowserRouter>
+        <div className="min-h-screen bg-zinc-50 text-zinc-900">
+          <Navbar onOpenAddModal={() => setIsAddModalOpen(true)} />
 
-        <Routes>
-          <Route path="/" element={<Catalog latestTool={latestTool} />} />
-          <Route path="/login" element={<Login />} />
-        </Routes>
+          <Routes>
+            <Route path="/" element={<Catalog latestTool={latestTool} />} />
+            <Route path="/signin" element={<SignIn />} />
+            <Route path="/signup" element={<SignUp />} />
+            <Route path="/login" element={<Navigate to="/signin" replace />} />
+            <Route
+              path="/profile"
+              element={
+                <ProtectedRoute>
+                  <MyProfile />
+                </ProtectedRoute>
+              }
+            />
+          </Routes>
 
-        <AddToolModal
-          isOpen={isAddModalOpen}
-          onClose={() => setIsAddModalOpen(false)}
-          onToolAdded={(tool) => setLatestTool(tool)}
-        />
-      </div>
-    </BrowserRouter>
+          <AddToolModal
+            isOpen={isAddModalOpen}
+            onClose={() => setIsAddModalOpen(false)}
+            onToolAdded={(tool) => setLatestTool(tool)}
+          />
+        </div>
+      </BrowserRouter>
+    </AuthProvider>
   );
 }
