@@ -1,11 +1,11 @@
 import express, { type Express, type Request, type Response } from 'express';
 import cors from 'cors';
 
-import authRoutes from './routes/authRoutes.ts';
-import borrowRequestRoutes from './routes/borrowRequestRoutes.ts';
-import toolRoutes from './routes/toolRoutes.ts';
+import authRoutes from './server/routes/authRoutes.ts';
+import borrowRequestRoutes from './server/routes/borrowRequestRoutes.ts';
+import toolRoutes from './server/routes/toolRoutes.ts';
 
-import { notFound, errorHandler } from './middleware/errorHandlers.ts';
+import { notFound, errorHandler } from './server/middleware/errorHandler.ts';
 
 export function createApp(): Express {
   const app = express();
