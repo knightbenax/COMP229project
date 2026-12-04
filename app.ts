@@ -13,7 +13,8 @@ export function createApp(): Express {
   app.set('trust proxy', 1);
   app.disable('x-powered-by');
 
-  app.use(cors());
+  // app.use(cors());
+  app.use(cors({ origin: process.env.CLIENT_ORIGIN || true, credentials: true }));
   app.use(express.json({ limit: '100kb' }));
 
   app.get('/healthz', (_req: Request, res: Response) => {

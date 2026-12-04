@@ -5,9 +5,9 @@
   "type": "module",
   "main": "server.ts",
   "scripts": {
-    "build": "tsc",
+     "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
     "start": "node server.ts",
-    "dev": "tsx watch server.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
     "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
