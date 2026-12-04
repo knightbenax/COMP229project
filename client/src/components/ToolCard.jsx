@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useAuth } from '../context/AuthContext';
 
 function getCurrentUser() {
   try {
@@ -15,6 +16,7 @@ function getCurrentUser() {
 }
 
 export default function ToolCard({ tool, onBorrowClick, onUpdateTool, onDeleteTool }) {
+  const { user } = useAuth();
   const [isEditing, setIsEditing] = useState(false);
   const [editData, setEditData] = useState({
     name: tool.name,
@@ -23,17 +25,16 @@ export default function ToolCard({ tool, onBorrowClick, onUpdateTool, onDeleteTo
     description: tool.description,
   });
 
-  const currentUser = getCurrentUser();
   const ownerId = typeof tool.owner === 'object' ? tool.owner?._id : tool.owner;
-  const isOwner = Boolean(currentUser?.id && ownerId && String(currentUser.id) === String(ownerId));
+  const isOwner = Boolean(user?._id && ownerId && String(user._id) === String(ownerId));
 
   const ownerName =
     (typeof tool.owner === 'object' ? tool.owner?.name || tool.owner?.fullName : null) ||
     tool.ownerName;
 
   const ownerLabel = isOwner
-    ? currentUser?.name
-      ? `${currentUser.name} (You)`
+    ? user?.name
+      ? `${user.name} (You)`
       : 'You'
     : ownerName
       ? `${ownerName} (Neighbor)`
