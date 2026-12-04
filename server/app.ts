@@ -5,7 +5,7 @@ import authRoutes from './routes/authRoutes.ts';
 import borrowRequestRoutes from './routes/borrowRequestRoutes.ts';
 import toolRoutes from './routes/toolRoutes.ts';
 
-import { notFound, errorHandler } from './middleware/errorHandlers.ts';
+import { notFound, errorHandler } from './middleware/errorHandler.ts';
 
 export function createApp(): Express {
   const app = express();
