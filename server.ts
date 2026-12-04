@@ -1,9 +1,12 @@
-import 'dotenv/config';
+import { config } from 'dotenv';
 import type { Server } from 'node:http';
+import { fileURLToPath } from 'node:url';
 import mongoose from 'mongoose';
 import { createApp } from './app.ts';
 import connectDB from './config/db.ts';
 import { loadEnv } from './config/env.ts';
+
+config({ path: fileURLToPath(new URL('./.env', import.meta.url)) });
 
 const SHUTDOWN_TIMEOUT_MS = 10_000;
 
