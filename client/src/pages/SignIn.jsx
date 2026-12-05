@@ -1,20 +1,18 @@
-
+// client/src/pages/SignIn.jsx
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { getApiError } from '../api/axiosClient';
 
 export default function SignIn() {
-  const [formData, setFormData] = useState({
-    email: '',
-    password: '',
-  });
-
+  const [formData, setFormData] = useState({ email: '', password: '' });
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
 
   const { signin } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
+  const redirectTo = location.state?.from?.pathname || '/';
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -23,9 +21,9 @@ export default function SignIn() {
 
     try {
       await signin(formData.email, formData.password);
-      navigate('/', { replace: true });
+      navigate(redirectTo, { replace: true });
     } catch (err) {
-      setError(getApiError(err, 'Failed to sign in.'));
+      setError(getApiError(err, 'Invalid email or password.'));
     } finally {
       setLoading(false);
     }
@@ -34,68 +32,38 @@ export default function SignIn() {
   return (
     <div className="min-h-[calc(100vh-4rem)] flex items-center justify-center px-4">
       <div className="w-full max-w-sm border border-zinc-200 bg-white p-8 rounded-lg">
-        <h1 className="text-xl font-bold tracking-tight text-zinc-900">
-          Welcome back
-        </h1>
-
+        <h1 className="text-xl font-bold tracking-tight text-zinc-900">Sign In</h1>
         <p className="text-sm text-zinc-500 mt-1">
-          Sign in to borrow or list tools.
+          Sign in to borrow or list tools in your neighborhood.
         </p>
 
         {error && (
-          <div
-            role="alert"
-            className="mt-4 p-3 text-xs bg-red-50 text-red-700 border border-red-200 rounded-md"
-          >
+          <div className="mt-4 p-3 text-xs bg-red-50 text-red-700 border border-red-200 rounded-md">
             {error}
           </div>
         )}
 
         <form onSubmit={handleSubmit} className="mt-6 space-y-4">
           <div>
-            <label
-              htmlFor="signin-email"
-              className="block text-xs font-medium text-zinc-700 mb-1"
-            >
-              Email
-            </label>
+            <label className="block text-xs font-medium text-zinc-700 mb-1">Email</label>
             <input
-              id="signin-email"
               type="email"
               required
-              autoComplete="email"
               value={formData.email}
-              onChange={(e) =>
-                setFormData({
-                  ...formData,
-                  email: e.target.value,
-                })
-              }
+              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               placeholder="you@example.com"
               className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
             />
           </div>
 
           <div>
-            <label
-              htmlFor="signin-password"
-              className="block text-xs font-medium text-zinc-700 mb-1"
-            >
-              Password
-            </label>
+            <label className="block text-xs font-medium text-zinc-700 mb-1">Password</label>
             <input
-              id="signin-password"
               type="password"
               required
-              autoComplete="current-password"
               value={formData.password}
-              onChange={(e) =>
-                setFormData({
-                  ...formData,
-                  password: e.target.value,
-                })
-              }
-              placeholder="Enter your password"
+              onChange={(e) => setFormData({ ...formData, password: e.target.value })}
+              placeholder="••••••••"
               className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
             />
           </div>
@@ -110,11 +78,8 @@ export default function SignIn() {
         </form>
 
         <div className="mt-6 pt-4 border-t border-zinc-100 text-center">
-          <Link
-            to="/signup"
-            className="text-xs text-zinc-500 hover:text-zinc-900 transition"
-          >
-            Don't have an account? Sign up
+          <Link to="/signup" className="text-xs text-zinc-500 hover:text-zinc-900 transition">
+            Don&apos;t have an account? Sign up
           </Link>
         </div>
       </div>

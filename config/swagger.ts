@@ -1,4 +1,7 @@
 import swaggerJSDoc, { type Options } from 'swagger-jsdoc';
+import { fileURLToPath } from 'node:url';
+
+const routeFiles = fileURLToPath(new URL('../routes/*.ts', import.meta.url));
 
 const options: Options = {
   definition: {
@@ -105,7 +108,7 @@ const options: Options = {
       { name: 'Items', description: 'Lost & found item posts' },
     ],
   },
-  apis: ['./routes/*.ts', './dist/routes/*.js'],
+  apis: [routeFiles],
 };
 
 const swaggerSpec = swaggerJSDoc(options);

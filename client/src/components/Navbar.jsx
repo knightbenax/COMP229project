@@ -1,5 +1,4 @@
 
-
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
@@ -27,17 +26,11 @@ export default function Navbar({ onOpenAddModal }) {
           className="text-lg font-bold tracking-tight text-zinc-900"
         >
           ToolShare
-          <span className="text-zinc-400 font-normal">
-            .local
-          </span>
+          <span className="text-zinc-400 font-normal">.local</span>
         </Link>
 
-        <div className="flex flex-wrap items-center gap-5">
-          <NavLink
-            to="/"
-            end
-            className={navLinkClass}
-          >
+        <div className="flex flex-wrap items-center gap-4">
+          <NavLink to="/" end className={navLinkClass}>
             Browse Tools
           </NavLink>
 
@@ -52,14 +45,9 @@ export default function Navbar({ onOpenAddModal }) {
 
           {isAuthenticated ? (
             <>
-              <NavLink
-                to="/profile"
-                className={navLinkClass}
-              >
+              <NavLink to="/profile" className={navLinkClass}>
                 My Profile
-                {user?.name
-                  ? ` (${user.name.split(' ')[0]})`
-                  : ''}
+                {user?.name ? ` (${user.name.split(' ')[0]})` : ''}
               </NavLink>
 
               <button
@@ -80,10 +68,7 @@ export default function Navbar({ onOpenAddModal }) {
             </>
           ) : (
             <>
-              <NavLink
-                to="/signin"
-                className={navLinkClass}
-              >
+              <NavLink to="/signin" className={navLinkClass}>
                 Sign In
               </NavLink>
 
