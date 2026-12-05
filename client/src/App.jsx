@@ -9,6 +9,8 @@ import SignIn from './pages/SignIn';
 import SignUp from './pages/SignUp';
 import MyProfile from './pages/MyProfile';
 import ProtectedRoute from './components/ProtectedRoutes';
+import BorrowRequests from './pages/BorrowRequests';
+import CreateBorrowRequest from './pages/CreateBorrowRequest';
 
 export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
@@ -30,6 +32,22 @@ export default function App() {
               element={
                 <ProtectedRoute>
                   <MyProfile />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/borrow-requests"
+              element={
+                <ProtectedRoute>
+                  <BorrowRequests />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/borrow-requests/new/:toolId"
+              element={
+                <ProtectedRoute>
+                  <CreateBorrowRequest />
                 </ProtectedRoute>
               }
             />
