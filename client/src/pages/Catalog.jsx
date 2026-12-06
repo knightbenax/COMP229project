@@ -25,13 +25,11 @@ export default function Catalog({ latestTool }) {
   }, []);
 
   // Append newly created tool
-  useEffect(() => {
-    if (latestTool) {
-      setTools((prev) => [latestTool, ...prev]);
-      setFeedback(`Added "${latestTool.name}" to library.`);
-      setTimeout(() => setFeedback(''), 3000);
-    }
-  }, [latestTool]);
+    const allTools =
+    latestTool && !tools.some((t) => t._id === latestTool._id)
+      ? [latestTool, ...tools]
+      : tools;
+
 
   // BORROW request
  const handleBorrowRequest = async (tool) => {
@@ -83,7 +81,7 @@ export default function Catalog({ latestTool }) {
     setTimeout(() => setFeedback(''), 3000);
   };
 
-  const filteredTools = tools.filter(
+  const filteredTools = allTools.filter(
     (t) =>
       t.name?.toLowerCase().includes(search.toLowerCase()) ||
       t.category?.toLowerCase().includes(search.toLowerCase())
