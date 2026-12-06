@@ -25,9 +25,16 @@ export default function Login() {
         : { email: formData.email, password: formData.password };
       const res = await api.post(endpoint, payload);
       localStorage.setItem('token', res.data.token);
+      if (res.data.user) {
+        localStorage.setItem('user', JSON.stringify(res.data.user));
+      }
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.message || 'Backend not connected yet—use Demo Mode below to test UI.');
+      setError(
+        err.response?.data?.error ||
+          err.response?.data?.message ||
+          'Backend not connected yet—use Demo Mode below to test UI.'
+      );
     } finally {
       setLoading(false);
     }
@@ -64,7 +71,7 @@ export default function Login() {
                 required
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="Kenneth Villanueva"
+                placeholder="Jane Doe"
                 className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
               />
             </div>
@@ -89,6 +96,7 @@ export default function Login() {
               type="password"
               name="password"
               required
+              minLength={isRegister ? 6 : undefined}
               value={formData.password}
               onChange={handleChange}
               placeholder="••••••••"
