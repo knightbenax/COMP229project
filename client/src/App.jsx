@@ -2,12 +2,19 @@ import { useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import AddToolModal from './components/AddToolModal';
+import Profile from './pages/Profile';
 import Catalog from './pages/Catalog';
 import Login from './pages/Login';
 
 export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [latestTool, setLatestTool] = useState(null);
+
+  const handleAccountDeleted = () => {
+    localStorage.removeItem('token');
+    localStorage.removeItem('user');
+    window.location.href = '/login';
+  };
 
   return (
     <BrowserRouter>
@@ -17,6 +24,10 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Catalog latestTool={latestTool} />} />
           <Route path="/login" element={<Login />} />
+          <Route
+            path="/profile"
+            element={<Profile onAccountDeleted={handleAccountDeleted} />}
+          />
         </Routes>
 
         <AddToolModal
