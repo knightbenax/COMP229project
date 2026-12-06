@@ -4,7 +4,6 @@ import Navbar from './components/Navbar';
 import AddToolModal from './components/AddToolModal';
 import { AuthProvider } from './context/AuthContext';
 import Catalog from './pages/Catalog';
-import Login from './pages/Login';
 import SignIn from './pages/SignIn';
 import SignUp from './pages/SignUp';
 import MyProfile from './pages/MyProfile';
