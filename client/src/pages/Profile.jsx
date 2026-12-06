@@ -36,17 +36,19 @@ export default function Profile({ onAccountDeleted }) {
   const [deleting, setDeleting] = useState(false);
   const [statusMsg, setStatusMsg] = useState({ type: '', text: '' });
 
-  useEffect(() => {
+    useEffect(() => {
     let active = true;
+    const tokenUser = decodeTokenUser();
+
     async function loadProfile() {
       try {
         const res = await api.get('/users/me');
         const userData = res.data?.user || res.data?.data || res.data;
         if (active && userData) {
           const next = {
-            id: userData._id || userData.id || decoded?.id || '',
-            name: userData.name || userData.fullName || decoded?.name || '',
-            email: userData.email || decoded?.email || '',
+            id: userData._id || userData.id || tokenUser?.id || '',
+            name: userData.name || userData.fullName || tokenUser?.name || '',
+            email: userData.email || tokenUser?.email || '',
             role: userData.role || 'Neighbor',
           };
           setProfile(next);
@@ -58,11 +60,13 @@ export default function Profile({ onAccountDeleted }) {
         if (active) setLoading(false);
       }
     }
+
     loadProfile();
     return () => {
       active = false;
     };
   }, []);
+
 
   const handleUpdateProfile = async (e) => {
     e.preventDefault();
