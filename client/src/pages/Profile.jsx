@@ -29,6 +29,7 @@ export default function Profile({ onAccountDeleted }) {
   const [formData, setFormData] = useState({
     name: decoded?.name || '',
     email: decoded?.email || '',
+    password: '',
   });
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -36,13 +37,13 @@ export default function Profile({ onAccountDeleted }) {
   const [deleting, setDeleting] = useState(false);
   const [statusMsg, setStatusMsg] = useState({ type: '', text: '' });
 
-    useEffect(() => {
+  useEffect(() => {
     let active = true;
     const tokenUser = decodeTokenUser();
 
     async function loadProfile() {
       try {
-        const res = await api.get('/users/me');
+        const res = await api.get('/auth/me');
         const userData = res.data?.user || res.data?.data || res.data;
         if (active && userData) {
           const next = {
@@ -52,10 +53,10 @@ export default function Profile({ onAccountDeleted }) {
             role: userData.role || 'Neighbor',
           };
           setProfile(next);
-          setFormData({ name: next.name, email: next.email });
+          setFormData({ name: next.name, email: next.email, password: '' });
         }
       } catch {
-        // Keep JWT-decoded fields if /users/me isn't implemented separately
+        // Keep JWT-decoded fields if request fails
       } finally {
         if (active) setLoading(false);
       }
@@ -67,7 +68,6 @@ export default function Profile({ onAccountDeleted }) {
     };
   }, []);
 
-
   const handleUpdateProfile = async (e) => {
     e.preventDefault();
     setSaving(true);
@@ -78,16 +78,15 @@ export default function Profile({ onAccountDeleted }) {
       email: formData.email.trim(),
     };
 
+    if (formData.password.trim()) {
+      payload.password = formData.password.trim();
+    }
+
     try {
-      let res;
-      try {
-        res = await api.put('/users/me', payload);
-      } catch (err) {
-        if (err.response?.status === 404 || err.response?.status === 405) {
-          res = await api.patch('/users/me', payload);
-        } else {
-          throw err;
-        }
+      const res = await api.put('/auth/me', payload);
+
+      if (res.data?.token) {
+        localStorage.setItem('token', res.data.token);
       }
 
       const updated = res.data?.user || res.data?.data || res.data || payload;
@@ -97,14 +96,14 @@ export default function Profile({ onAccountDeleted }) {
         email: updated.email || payload.email,
       };
       setProfile(next);
-      setFormData({ name: next.name, email: next.email });
+      setFormData({ name: next.name, email: next.email, password: '' });
       localStorage.setItem('user', JSON.stringify(next));
       setStatusMsg({ type: 'success', text: 'Profile updated successfully.' });
     } catch (err) {
       const msg =
         err.response?.data?.message ||
         err.response?.data?.error ||
-        'Could not update profile. Check your backend user update route.';
+        'Could not update profile.';
       setStatusMsg({ type: 'error', text: msg });
     } finally {
       setSaving(false);
@@ -116,16 +115,7 @@ export default function Profile({ onAccountDeleted }) {
     setStatusMsg({ type: '', text: '' });
 
     try {
-      try {
-        await api.delete('/users/me');
-      } catch (err) {
-        if ((err.response?.status === 404 || err.response?.status === 405) && profile.id) {
-          await api.delete(`/users/${profile.id}`);
-        } else {
-          throw err;
-        }
-      }
-
+      await api.delete('/auth/me');
       localStorage.removeItem('token');
       localStorage.removeItem('user');
       onAccountDeleted();
@@ -133,7 +123,7 @@ export default function Profile({ onAccountDeleted }) {
       const msg =
         err.response?.data?.message ||
         err.response?.data?.error ||
-        'Could not delete account. Check your backend user delete route.';
+        'Could not delete account.';
       setStatusMsg({ type: 'error', text: msg });
       setDeleting(false);
     }
@@ -215,6 +205,21 @@ export default function Profile({ onAccountDeleted }) {
             value={formData.email}
             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
             placeholder="you@example.com"
+            className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
+          />
+        </div>
+
+        <div>
+          <label className="block text-xs font-medium text-zinc-700 mb-1">
+            New Password{' '}
+            <span className="text-zinc-400 font-normal">(leave blank to keep current)</span>
+          </label>
+          <input
+            type="password"
+            minLength={6}
+            value={formData.password}
+            onChange={(e) => setFormData({ ...formData, password: e.target.value })}
+            placeholder="••••••••"
             className="w-full px-3 py-2 text-sm border border-zinc-300 rounded-md focus:outline-none focus:border-zinc-900"
           />
         </div>
