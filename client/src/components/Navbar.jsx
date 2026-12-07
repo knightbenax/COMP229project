@@ -2,7 +2,7 @@ import { NavLink, useNavigate } from 'react-router-dom';
 
 export default function Navbar({ onOpenAddModal }) {
   const navigate = useNavigate();
-  const isAuthenticated = Boolean(localStorage.getItem('token'));
+  const { isAuthenticated, user, signout } = useAuth();
 
   const handleSignOut = () => {
     localStorage.removeItem('token');
@@ -61,6 +61,7 @@ export default function Navbar({ onOpenAddModal }) {
               >
                 + List a Tool
               </button>
+
               <button
                 type="button"
                 onClick={handleSignOut}

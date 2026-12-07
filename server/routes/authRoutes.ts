@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import requireAuth from '../middleware/auth.ts';
-import { signup, signin, me } from '../controllers/authController.ts';
+import { signup, signin, me, updateMe, deleteMe } from '../controllers/authController.ts';
 
 const router = Router();
 
@@ -98,5 +98,9 @@ router.post('/signin', signin);
  *               $ref: '#/components/schemas/Error'
  */
 router.get('/me', requireAuth, me);
+
+router.put('/me', requireAuth, updateMe);
+router.delete('/me', requireAuth, deleteMe);
+
 
 export default router;

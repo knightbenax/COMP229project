@@ -1,10 +1,15 @@
 import { useState } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import AddToolModal from './components/AddToolModal';
 import Profile from './pages/Profile';
 import Catalog from './pages/Catalog';
-import Login from './pages/Login';
+import SignIn from './pages/SignIn';
+import SignUp from './pages/SignUp';
+import MyProfile from './pages/MyProfile';
+import ProtectedRoute from './components/ProtectedRoutes';
+import BorrowRequests from './pages/BorrowRequests';
+import CreateBorrowRequest from './pages/CreateBorrowRequest';
 
 export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
@@ -30,12 +35,13 @@ export default function App() {
           />
         </Routes>
 
-        <AddToolModal
-          isOpen={isAddModalOpen}
-          onClose={() => setIsAddModalOpen(false)}
-          onToolAdded={(tool) => setLatestTool(tool)}
-        />
-      </div>
-    </BrowserRouter>
+          <AddToolModal
+            isOpen={isAddModalOpen}
+            onClose={() => setIsAddModalOpen(false)}
+            onToolAdded={(tool) => setLatestTool(tool)}
+          />
+        </div>
+      </BrowserRouter>
+    </AuthProvider>
   );
 }

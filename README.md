@@ -6,6 +6,9 @@ Copy `.env.example` to `.env`, then set `MONGODB_URI`, `DB_NAME`, and `JWT_SECRE
 `DB_NAME` is passed explicitly to Mongoose, so the connection uses that database
 even when the MongoDB URI does not include a database path.
 
+The Express API lives in `server/`. From the project root, run `npm start` to
+start the API or `npm run dev` to start the client and API together.
+
 Why it works: It features a clear, real-world domain with distinct entities (Users, Tools/Items, and Borrow Requests/Transactions). It fits the Node.js/Express MVC pattern naturally and maps cleanly to standard CRUD operations. 
 
  
@@ -106,3 +109,12 @@ GitHub Repository: Initialize a shared repo with a clean folder structure (/serv
 Project Board: Board in Github with columns: Product Backlog, To Do, In Progress, and Done covering tasks like "Setup Express server", "Implement User Schema", and "Test Tool CRUD via Postman". 
 
  
+To Run: 
+
+npm install
+npm run dev
+
+cd into client folder and run
+
+npm install
+npm run dev
