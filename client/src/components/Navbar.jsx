@@ -1,8 +1,9 @@
 import { NavLink, useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 
 export default function Navbar({ onOpenAddModal }) {
   const navigate = useNavigate();
-  const { isAuthenticated, user, signout } = useAuth();
+  const { isAuthenticated } = useAuth();
 
   const handleSignOut = () => {
     localStorage.removeItem('token');
