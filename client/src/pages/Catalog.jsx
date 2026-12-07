@@ -25,10 +25,11 @@ export default function Catalog({ latestTool }) {
   }, []);
 
   // Append newly created tool
-  const allTools =
-  latestTool && !tools.some((t) => t._id === latestTool._id)
-    ? [latestTool, ...tools]
-    : tools;
+    const allTools =
+    latestTool && !tools.some((t) => t._id === latestTool._id)
+      ? [latestTool, ...tools]
+      : tools;
+
 
   // BORROW request
  const handleBorrowRequest = async (tool) => {
