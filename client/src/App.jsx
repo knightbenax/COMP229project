@@ -1,15 +1,11 @@
 import { useState } from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { AuthProvider } from './context/AuthContext';
 import Navbar from './components/Navbar';
 import AddToolModal from './components/AddToolModal';
-import Profile from './pages/Profile';
 import Catalog from './pages/Catalog';
-import SignIn from './pages/SignIn';
-import SignUp from './pages/SignUp';
-import MyProfile from './pages/MyProfile';
-import ProtectedRoute from './components/ProtectedRoutes';
-import BorrowRequests from './pages/BorrowRequests';
-import CreateBorrowRequest from './pages/CreateBorrowRequest';
+import Login from './pages/Login';
+import Profile from './pages/Profile';
 
 export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
@@ -22,18 +18,19 @@ export default function App() {
   };
 
   return (
-    <BrowserRouter>
-      <div className="min-h-screen bg-zinc-50 text-zinc-900">
-        <Navbar onOpenAddModal={() => setIsAddModalOpen(true)} />
+    <AuthProvider>
+      <BrowserRouter>
+        <div className="min-h-screen bg-zinc-50 text-zinc-900">
+          <Navbar onOpenAddModal={() => setIsAddModalOpen(true)} />
 
-        <Routes>
-          <Route path="/" element={<Catalog latestTool={latestTool} />} />
-          <Route path="/login" element={<Login />} />
-          <Route
-            path="/profile"
-            element={<Profile onAccountDeleted={handleAccountDeleted} />}
-          />
-        </Routes>
+          <Routes>
+            <Route path="/" element={<Catalog latestTool={latestTool} />} />
+            <Route path="/login" element={<Login />} />
+            <Route
+              path="/profile"
+              element={<Profile onAccountDeleted={handleAccountDeleted} />}
+            />
+          </Routes>
 
           <AddToolModal
             isOpen={isAddModalOpen}
