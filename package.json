@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "description": "COMP229 Project - Group 1",
   "type": "module",
-  "main": "server/server.ts",
+  "main": "server.ts",
   "scripts": {
     "dev": "npm --prefix client run dev",
     "build": "npm --prefix client run build",
