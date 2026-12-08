@@ -55,6 +55,10 @@ export default function Navbar({ onOpenAddModal }) {
               <NavLink to="/profile" className={navLinkClass}>
                 My Profile
               </NavLink>
+
+              <NavLink to="/borrow-requests" className={navLinkClass}>
+                My Borrow Requests
+              </NavLink>
               <button
                 type="button"
                 onClick={onOpenAddModal}

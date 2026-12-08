@@ -6,6 +6,8 @@ import AddToolModal from './components/AddToolModal';
 import Catalog from './pages/Catalog';
 import Login from './pages/Login';
 import Profile from './pages/Profile';
+import CreateBorrowRequest from './pages/CreateBorrowRequest';
+import BorrowRequests from './pages/BorrowRequests';
 
 export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
@@ -29,6 +31,14 @@ export default function App() {
             <Route
               path="/profile"
               element={<Profile onAccountDeleted={handleAccountDeleted} />}
+            />
+            <Route
+              path="/borrow-requests/new/:toolId"
+              element={<CreateBorrowRequest />}
+            />
+            <Route
+              path="/borrow-requests"
+              element={<BorrowRequests />}
             />
           </Routes>
 
