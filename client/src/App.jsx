@@ -4,9 +4,10 @@ import { AuthProvider } from './context/AuthContext';
 import Navbar from './components/Navbar';
 import AddToolModal from './components/AddToolModal';
 import Catalog from './pages/Catalog';
-import SignIn from './pages/SignIn';
-import SignUp from './pages/SignUp';
+import Login from './pages/Login';
 import Profile from './pages/Profile';
+import BorrowRequests from './pages/BorrowRequests';
+import CreateBorrowRequest from './pages/CreateBorrowRequest';
 
 export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function App() {
   const handleAccountDeleted = () => {
     localStorage.removeItem('token');
     localStorage.removeItem('user');
-    window.location.href = '/signin';
+    window.location.href = '/login';
   };
 
   return (
@@ -26,12 +27,15 @@ export default function App() {
 
           <Routes>
             <Route path="/" element={<Catalog latestTool={latestTool} />} />
-            <Route path="/login" element={<SignIn />} />
-            <Route path="/signin" element={<SignIn />} />
-            <Route path="/signup" element={<SignUp />} />
+            <Route path="/login" element={<Login />} />
             <Route
               path="/profile"
               element={<Profile onAccountDeleted={handleAccountDeleted} />}
+            />
+            <Route path="/borrow-requests" element={<BorrowRequests />} />
+            <Route
+              path="/borrow-requests/new/:toolId"
+              element={<CreateBorrowRequest />}
             />
           </Routes>
 

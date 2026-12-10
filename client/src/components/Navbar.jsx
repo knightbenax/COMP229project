@@ -3,13 +3,11 @@ import { useAuth } from '../context/AuthContext';
 
 export default function Navbar({ onOpenAddModal }) {
   const navigate = useNavigate();
-  const { isAuthenticated } = useAuth();
+  const { isAuthenticated, signout } = useAuth();
 
   const handleSignOut = () => {
-    localStorage.removeItem('token');
-    localStorage.removeItem('user');
+    signout();
     navigate('/login');
-    window.location.reload();
   };
 
   const navLinkClass = ({ isActive }) =>
@@ -52,6 +50,9 @@ export default function Navbar({ onOpenAddModal }) {
 
           {isAuthenticated ? (
             <>
+              <NavLink to="/borrow-requests" className={navLinkClass}>
+                My Requests
+              </NavLink>
               <NavLink to="/profile" className={navLinkClass}>
                 My Profile
               </NavLink>

@@ -56,16 +56,17 @@ export default function ToolCard({
   };
 
   // BORROW: Open the borrowing form
-  const handleBorrowClick = () => {
+    const handleBorrowClick = () => {
     if (isOwner || !isAvailable) return;
 
     if (!isAuthenticated) {
-      navigate('/signin');
+      navigate('/login');
       return;
     }
 
     navigate(`/borrow-requests/new/${tool._id}`);
   };
+
 
   // EDIT TOOL FORM
   if (isEditing) {

@@ -1,12 +1,13 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import api from '../api/axiosClient';
+import { useAuth } from '../context/AuthContext';
 
 export default function Login() {
   const [isRegister, setIsRegister] = useState(false);
   const [formData, setFormData] = useState({ name: '', email: '', password: '' });
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  const { signin, signup } = useAuth();
   const navigate = useNavigate();
 
   const handleChange = (e) => {
@@ -19,21 +20,17 @@ export default function Login() {
     setLoading(true);
 
     try {
-      const endpoint = isRegister ? '/auth/signup' : '/auth/signin';
-      const payload = isRegister
-        ? formData
-        : { email: formData.email, password: formData.password };
-      const res = await api.post(endpoint, payload);
-      localStorage.setItem('token', res.data.token);
-      if (res.data.user) {
-        localStorage.setItem('user', JSON.stringify(res.data.user));
+      if (isRegister) {
+        await signup(formData.name, formData.email, formData.password);
+      } else {
+        await signin(formData.email, formData.password);
       }
       navigate('/');
     } catch (err) {
       setError(
         err.response?.data?.error ||
           err.response?.data?.message ||
-          'Backend not connected yet—use Demo Mode below to test UI.'
+          'Authentication failed. Please check your credentials.'
       );
     } finally {
       setLoading(false);
@@ -42,7 +39,7 @@ export default function Login() {
 
   const handleMockLogin = () => {
     localStorage.setItem('token', 'mock-demo-token');
-    navigate('/');
+    window.location.href = '/';
   };
 
   return (
