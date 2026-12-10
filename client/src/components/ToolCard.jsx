@@ -1,4 +1,3 @@
-
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
@@ -44,9 +43,7 @@ export default function ToolCard({
     ? user?.name
       ? `${user.name} (You)`
       : 'You'
-    : ownerName
-      ? `${ownerName} (Neighbor)`
-      : 'Neighbor';
+    : ownerName || 'Neighbor';
 
   const isAvailable = tool.isAvailable !== false;
 

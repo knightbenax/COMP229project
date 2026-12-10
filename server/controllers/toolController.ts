@@ -69,6 +69,8 @@ export async function createTool(
       owner: req.userId,
     });
 
+    await tool.populate('owner', 'name');
+
     res.status(201).json(tool);
   } catch (error) {
     if (error instanceof mongoose.Error.ValidationError) {
@@ -105,7 +107,9 @@ export async function getTools(
         ? {}
         : { isAvailable: availability === 'true' };
 
-    const tools = await Tool.find(filter).sort({ createdAt: -1 });
+    const tools = await Tool.find(filter)
+      .populate('owner', 'name')
+      .sort({ createdAt: -1 });
 
     res.status(200).json(tools);
   } catch (error) {
@@ -127,7 +131,7 @@ export async function getToolById(
       return;
     }
 
-    const tool = await Tool.findById(id);
+    const tool = await Tool.findById(id).populate('owner', 'name');
 
     if (!tool) {
       res.status(404).json({ error: 'Tool not found' });
@@ -231,6 +235,7 @@ export async function updateTool(
     }
 
     await tool.save();
+    await tool.populate('owner', 'name');
 
     res.status(200).json(tool);
   } catch (error) {
