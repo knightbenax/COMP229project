@@ -4,7 +4,8 @@ import { AuthProvider } from './context/AuthContext';
 import Navbar from './components/Navbar';
 import AddToolModal from './components/AddToolModal';
 import Catalog from './pages/Catalog';
-import Login from './pages/Login';
+import SignIn from './pages/SignIn';
+import SignUp from './pages/SignUp';
 import Profile from './pages/Profile';
 
 export default function App() {
@@ -14,7 +15,7 @@ export default function App() {
   const handleAccountDeleted = () => {
     localStorage.removeItem('token');
     localStorage.removeItem('user');
-    window.location.href = '/login';
+    window.location.href = '/signin';
   };
 
   return (
@@ -25,7 +26,9 @@ export default function App() {
 
           <Routes>
             <Route path="/" element={<Catalog latestTool={latestTool} />} />
-            <Route path="/login" element={<Login />} />
+            <Route path="/login" element={<SignIn />} />
+            <Route path="/signin" element={<SignIn />} />
+            <Route path="/signup" element={<SignUp />} />
             <Route
               path="/profile"
               element={<Profile onAccountDeleted={handleAccountDeleted} />}
