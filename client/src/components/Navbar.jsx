@@ -40,7 +40,7 @@ export default function Navbar({ onOpenAddModal }) {
             </svg>
           </span>
           <span className="text-lg font-bold tracking-tight text-zinc-900">
-            ToolShare<span className="text-zinc-400 font-normal">.local</span>
+            Tool Share<span className="text-zinc-400 font-normal"> Local</span>
           </span>
         </NavLink>
 
